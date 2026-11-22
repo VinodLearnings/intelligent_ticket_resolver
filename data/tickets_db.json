@@ -1,5 +1,226 @@
 [
   {
+    "ticket_id": "TCK-A5A06F",
+    "jira_key": "KAN-1009",
+    "jira_url": "https://grajeshvarma987.atlassian.net/browse/KAN-1009",
+    "user_id": "chowdary",
+    "user_name": "Chowdary",
+    "title": "Defective power adapter",
+    "description": "Defective power adapter received and not working",
+    "created_at": "2026-11-22T08:43:16.006317Z",
+    "status": "AI_RESOLVED",
+    "jira_status": "SYNCED_RESOLVED",
+    "classification": {
+      "category": "Technical",
+      "priority": "Low",
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "key_issue": "Defective power adapter received and not working",
+      "escalation_keywords_detected": []
+    },
+    "routing": {
+      "primary_department": "Technical Support",
+      "backup_department": "Tier 2 Engineering",
+      "needs_escalation": false,
+      "routing_confidence": 0.88,
+      "routing_reason": "Routed based on 'Technical' category with 'Low' priority classification."
+    },
+    "escalation": {
+      "escalation_needed": false,
+      "escalation_level": 1,
+      "reasons": [
+        "Routine customer inquiry within normal operating thresholds."
+      ],
+      "recommended_action": "Standard automated ticket resolution with frontline queue visibility."
+    },
+    "retrieved_knowledge": [
+      {
+        "doc_type": "KDI",
+        "doc_id": "KDI-014",
+        "title": "KDI-014 power adapter safety replacement",
+        "content": "# KDI-014: PowerBrick 65W \u2014 Electrical Hazard, Sparks & Safety Replacement Protocol\n\n## Problem Description\nPowerBrick 65W adapter produces sparks when plugged into the wall outlet or into the laptop. Visible sparks, burning smell, discoloration on the plug, or the adapter feels abnormally hot (>50\u00b0C surface temperature). Customer safety at risk.\n\n## \u26a0\ufe0f CRITICAL SAFETY NOTICE\nThis is a **Level 3 Safety Incident**. Any report of sparks, smoke, burning smell, or electrical hazard from the PowerBrick 65W must be **immediately escalated** to the Safety Officer and Escalation & Crisis Team. Do NOT provide standard troubleshooting steps. Dispatch emergency replacement immediately.\n\n## Affected Products\n- PowerBrick 65W (USB-C GaN charger, all models)\n- Specific batch recall: Units manufactured between January 2026 and April 2026 (batch code PB65W-2601 to PB65W-2604 on bottom label).\n\n## Root Cause Analysis\n- **Faulty GaN (Gallium Nitride) transistor** in recalled batch \u2014 transistor failure during PFC (Power Factor Correction) stage causes arcing at startup.\n- **Loose plug prong** \u2014 manufacturing defect in the folding prong mechanism. Loose prong causes intermittent contact arc.\n- **Damaged cable insulation** \u2014 physical damage to the USB-C cable (not adapter) causing short circuit at the connector.\n- **Outlet issue** \u2014 Faulty wall outlet with reverse polarity (less common, verify with another device).\n\n## Mandatory Safety Response Protocol\n\n### IMMEDIATE ACTIONS (Do NOT skip)\n1. **Stop Using the Adapter Immediately**: Instruct customer to unplug the adapter from both the wall and the laptop right now.\n2. **Do Not Attempt to Repair**: Under no circumstances should the customer open, repair, or continue using the adapter.\n3. **Store Safely**: Place adapter in a non-flammable container (metal, ceramic). Do NOT store in a bag or near fabric.\n4. **Check Batch Code**: Ask customer to check the label on the bottom of the PowerBrick for batch code PB65W-2601 to PB65W-2604.\n\n### Replacement Dispatch (SLA: Same Business Day)\n5. **Expedited Replacement**: Dispatch a replacement PowerBrick 65W (new batch PB65W-2605+) via same-day or next-morning courier.\n6. **Pre-paid Return Envelope**: Include a pre-paid, fire-resistant return mailer for the defective unit.\n7. **Safety Incident Report**: File report in Safety Management System within 2 hours: safety.internal/incident-report\n8. **Alert Safety Officer**: Send SMS + email to: safety-officer@ticketsense.com with order ID, customer contact, and batch code.\n\n### Post-Incident Follow-Up\n9. **24-Hour Check-In**: Support agent calls customer the following business day to confirm receipt of replacement and verify no injuries or property damage.\n10. **Regulatory Notification**: If physical injury or property damage reported, escalate to Legal & Regulatory Compliance immediately.\n\n## Temporary Power Workaround\n- Customer may use any USB-C PD charger rated 45W+ (from reputable brands: Anker, Belkin, Apple) as a temporary substitute while awaiting replacement.\n\n## Authoritative Customer Response Template\n\"Dear Customer,\n\n**URGENT SAFETY NOTICE \u2014 Please Read Immediately**\n\nWe sincerely apologize for this frightening experience. Your safety is our absolute top priority.\n\n**Please take these actions right now:**\n1. Unplug the PowerBrick 65W from both the wall outlet and your laptop.\n2. Do NOT use it again under any circumstances.\n3. Place it in a safe location away from flammable materials.\n\nWe are dispatching a brand new replacement adapter to you via priority courier today. You will receive a tracking number within 2 hours.\n\nA pre-paid return envelope for the defective unit will be included \u2014 please use it to return the adapter safely.\n\nA member of our customer safety team will contact you personally within 1 business hour to confirm everything is in order.\n\nAgain, we deeply apologize for this unacceptable situation and are treating this as our highest priority.\n\nSincerely,\nTicketSense Safety & Customer Care Team\"\n",
+        "path": "D:\\GITHUB_ML\\21Nov2026\\intelligent_ticket_resolver\\intelligent_support\\knowledge_base\\kdi\\KDI-014_power_adapter_safety_replacement.md",
+        "score": 0.1214,
+        "excerpt": "PowerBrick 65W adapter produces sparks when plugged into the wall outlet or into the laptop. Visible sparks, burning smell, discoloration on the plug, or the adapter feels abnormally hot (>50\u00b0C surface temperature). Customer safety at risk. This is a **Level 3 Safety Incident**. Any report of sparks, smoke, burning smell, or electrical hazard from the PowerBrick 65W must be **immediately escalated** to the Safety Officer and Escalation & Crisis Team. Do NOT provide standard troubleshooting steps. Dispatch emergency replacement immediately. - PowerBrick 65W (USB-C GaN charger, all models) - Specific batch recall: Units manufactured between January 2026 and April 2026 (batch code PB65W-2601 to PB65W-2604 on bottom label)."
+      },
+      {
+        "doc_type": "Resolved Ticket",
+        "doc_id": "RES-8015",
+        "title": "Historical Case: Package delivered in torn packaging and the intern...",
+        "content": "Customer Issue: Package delivered in torn packaging and the internal seal was broken. Missing power adapter.\nRoot Cause: Carrier transit damage and package tampering during regional hub sorting.\nSolution: Filed carrier damage claim with carrier tracking ORD-94812. Immediately dispatched an expedited missing accessory package via priority courier.\nSteps: 1. Verify package photos uploaded by customer. 2. Initiate carrier claim #CLM-4019. 3. Create replacement order for PowerBrick 65W with free 1-day shipping. 4. Credited $20 courtesy credit to customer account for inconvenience.",
+        "solution": "Filed carrier damage claim with carrier tracking ORD-94812. Immediately dispatched an expedited missing accessory package via priority courier.",
+        "steps": [
+          "1. Verify package photos uploaded by customer.",
+          "2. Initiate carrier claim #CLM-4019.",
+          "3. Create replacement order for PowerBrick 65W with free 1-day shipping.",
+          "4. Credited $20 courtesy credit to customer account for inconvenience."
+        ],
+        "path": "D:\\GITHUB_ML\\21Nov2026\\intelligent_ticket_resolver\\intelligent_support\\knowledge_base\\resolved_tickets\\historical_resolved_tickets.json",
+        "score": 0.0896,
+        "excerpt": "Customer Issue: Package delivered in torn packaging and the internal seal was broken. Missing power adapter. Root Cause: Carrier transit damage and package tampering during regional hub sorting. Solution: Filed carrier damage claim with carrier tracking ORD-94812. Immediately dispatched an expedited missing accessory package via priority courier. Steps: 1. Verify package photos uploaded by customer. 2. Initiate carrier claim #CLM-4019. 3. Create replacement order for PowerBrick 65W with free 1-day shipping. 4. Credited $20 courtesy credit to customer account for inconvenience."
+      },
+      {
+        "doc_type": "KDI",
+        "doc_id": "KDI-001",
+        "title": "KDI-001 bluetooth connectivity",
+        "content": "# KDI-001: Bluetooth & Wireless Peripherals Connectivity Guide\n\n## Problem Description\nPeripheral devices (Wireless Mouse, EchoPods, Smart Watch) repeatedly disconnecting or failing to pair with Windows/macOS.\n\n## Root Cause Analysis\n- Outdated Bluetooth radio firmware or OS power management putting Bluetooth controller to sleep.\n- Interference on 2.4 GHz spectrum from Wi-Fi routers or USB 3.0 ports.\n- Corrupted device pairing cache.\n\n## Verified Step-by-Step Resolution\n1. **Reset Device Pairing**:\n   - Turn off the peripheral device. Hold power/pairing button for 10 seconds until LED rapidly flashes blue/red.\n   - On host OS, go to Settings -> Bluetooth -> Remove Device.\n2. **Clear Bluetooth Cache**:\n   - On Windows: Open Device Manager -> Bluetooth -> Uninstall Intel/Realtek Bluetooth Adapter (do NOT delete driver software) -> Restart PC.\n   - On macOS: Shift+Option click Bluetooth icon -> Reset Bluetooth Module.\n3. **Power Management Tweak**:\n   - Device Manager -> Bluetooth Adapter -> Properties -> Power Management -> Uncheck \"Allow computer to turn off this device to save power\".\n4. **Port Re-allocation**:\n   - Move 2.4 GHz USB dongles away from USB 3.0 ports using an extension cable to eliminate radio interference.\n",
+        "path": "D:\\GITHUB_ML\\21Nov2026\\intelligent_ticket_resolver\\intelligent_support\\knowledge_base\\kdi\\KDI-001_bluetooth_connectivity.md",
+        "score": 0.0864,
+        "excerpt": "Peripheral devices (Wireless Mouse, EchoPods, Smart Watch) repeatedly disconnecting or failing to pair with Windows/macOS. - Outdated Bluetooth radio firmware or OS power management putting Bluetooth controller to sleep. - Interference on 2.4 GHz spectrum from Wi-Fi routers or USB 3.0 ports. - Corrupted device pairing cache."
+      }
+    ],
+    "solution": "Dear Customer,\n\nThank you for contacting TicketSense Support regarding your inquiry.\n\n**Verified Technical Guidance (Ref: KDI-014 - KDI-014 power adapter safety replacement):**\n\nDear Customer,\n\n**URGENT SAFETY NOTICE \u2014 Please Read Immediately**\n\nWe sincerely apologize for this frightening experience. Your safety is our absolute top priority.\n\n**Please take these actions right now:**\n1. Unplug the PowerBrick 65W from both the wall outlet and your laptop.\n2. Do NOT use it again under any circumstances.\n3. Place it in a safe location away from flammable materials.\n\nWe are dispatching a brand new replacement adapter to you via priority courier today. You will receive a tracking number within 2 hours.\n\nA pre-paid return envelope for the defective unit will be included \u2014 please use it to return the adapter safely.\n\nA member of our customer safety team will contact you personally within 1 business hour to confirm everything is in order.\n\nAgain, we deeply apologize for this unacceptable situation and are treating this as our highest priority.\n\nSincerely,\nTicketSense Safety & Customer Care Team\n\n\nThis case is managed by our **Technical Support** under TicketSense SLA. Please feel free to reach out if you need any additional clarification.\n\n\nWarm regards,\nTicketSense Support Intelligence",
+    "reopen_history": []
+  },
+  {
+    "ticket_id": "TCK-840338",
+    "jira_key": "KAN-1008",
+    "jira_url": "https://grajeshvarma987.atlassian.net/browse/KAN-1008",
+    "user_id": "chowdary",
+    "user_name": "Chowdary",
+    "title": "payment change",
+    "description": "Can I change my payment method from monthly credit card to annual PayPal?",
+    "created_at": "2026-11-22T08:40:48.722162Z",
+    "status": "AI_RESOLVED",
+    "jira_status": "SYNCED_RESOLVED",
+    "classification": {
+      "category": "Billing",
+      "priority": "Low",
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "key_issue": "Can I change my payment method from monthly credit card to annual PayPal",
+      "escalation_keywords_detected": []
+    },
+    "routing": {
+      "primary_department": "Billing & Finance",
+      "backup_department": "Customer Accounts",
+      "needs_escalation": false,
+      "routing_confidence": 0.88,
+      "routing_reason": "Routed based on 'Billing' category with 'Low' priority classification."
+    },
+    "escalation": {
+      "escalation_needed": false,
+      "escalation_level": 1,
+      "reasons": [
+        "Routine customer inquiry within normal operating thresholds."
+      ],
+      "recommended_action": "Standard automated ticket resolution with frontline queue visibility."
+    },
+    "retrieved_knowledge": [
+      {
+        "doc_type": "Resolved Ticket",
+        "doc_id": "RES-8031",
+        "title": "Historical Case: My subscription was cancelled but I never requeste...",
+        "content": "Customer Issue: My subscription was cancelled but I never requested cancellation. I am still being charged.\nRoot Cause: Payment method on file expired causing dunning failure. Automated dunning cycle exhausted after 3 retries over 7 days, triggering account suspension. Customer was not aware expiry was approaching.\nSolution: Reactivated subscription after customer updated credit card. Waived the missed month charge as goodwill. Added proactive billing alert emails 30 days before card expiry.\nSteps: 1. Confirm subscription cancellation timestamp and dunning failure reason in Billing Console. 2. Customer updates payment method at portal.supportcorp.com/billing/payment-method. 3. Trigger manual charge retry via Billing Console. 4. Apply one-month waiver credit of $12 to account as goodwill for failed notification. 5. Enable 30-day card expiry warning email for customer account.",
+        "solution": "Reactivated subscription after customer updated credit card. Waived the missed month charge as goodwill. Added proactive billing alert emails 30 days before card expiry.",
+        "steps": [
+          "1. Confirm subscription cancellation timestamp and dunning failure reason in Billing Console.",
+          "2. Customer updates payment method at portal.supportcorp.com/billing/payment-method.",
+          "3. Trigger manual charge retry via Billing Console.",
+          "4. Apply one-month waiver credit of $12 to account as goodwill for failed notification.",
+          "5. Enable 30-day card expiry warning email for customer account."
+        ],
+        "path": "D:\\GITHUB_ML\\21Nov2026\\intelligent_ticket_resolver\\intelligent_support\\knowledge_base\\resolved_tickets\\historical_resolved_tickets.json",
+        "score": 0.2603,
+        "excerpt": "Customer Issue: My subscription was cancelled but I never requested cancellation. I am still being charged. Root Cause: Payment method on file expired causing dunning failure. Automated dunning cycle exhausted after 3 retries over 7 days, triggering account suspension. Customer was not aware expiry was approaching. Solution: Reactivated subscription after customer updated credit card. Waived the missed month charge as goodwill. Added proactive billing alert emails 30 days before card expiry. Steps: 1. Confirm subscription cancellation timestamp and dunning failure reason in Billing Console. 2. Customer updates payment method at portal.supportcorp.com/billing/payment-method. 3. Trigger manual charge retry via Billing Console. 4. Apply one-month waiver credit of $12 to account as goodwill for failed notification. 5. Enable 30-day card expiry warning email for customer account."
+      },
+      {
+        "doc_type": "KDI",
+        "doc_id": "KDI-015",
+        "title": "KDI-015 subscription payment method update",
+        "content": "# KDI-015: CloudSync \u2014 Subscription Payment Failure, Dunning & Reactivation\n\n## Problem Description\nCustomer's CloudSync subscription was cancelled or suspended without their request. Account shows \"Suspended\" or \"Payment Failed\" status. Customer is still being charged for a cancelled subscription, or cannot access their data due to subscription lapse.\n\n## Root Cause Analysis\n- **Expired payment method**: Credit/debit card on file expired. Our billing system (Stripe) attempts 3 retries over 7 days (dunning cycle) before suspending the account.\n- **Bank declined**: Issuing bank blocked the transaction as \"suspicious activity\" (common with international charges or new subscription amounts).\n- **Billing email not delivered**: Dunning failure warnings sent to billing email which may be different from login email or may be filtering to spam.\n- **PayPal billing agreement lapse**: PayPal pre-approved billing agreements require periodic re-authorization; agreement expired silently.\n- **Customer-initiated but unintended**: Cancellation triggered accidentally via self-service portal, or by another team member with account access.\n\n## Verified Step-by-Step Resolution\n\n### Account Reactivation\n1. **Verify Cancellation Reason**:\n   - Admin Portal \u2192 Billing Console \u2192 Account ID \u2192 Subscription History \u2192 Identify cancellation trigger (dunning_failed, customer_cancel, payment_declined).\n2. **Update Payment Method**:\n   - Customer Portal: portal.cloudsync.com/billing/payment-method\n   - Add new card or update expiry date.\n   - Card must pass Luhn check and 3D Secure authorization.\n3. **Manual Charge Retry**:\n   - After customer updates payment: Admin Portal \u2192 Billing Console \u2192 Subscription \u2192 \"Retry Payment\" button.\n   - Alternatively, customer can initiate from portal.cloudsync.com/billing/retry-payment.\n4. **Reactivate Subscription**:\n   - If subscription was fully cancelled (not just suspended): Admin \u2192 Billing \u2192 \"Reactivate Subscription\" \u2192 Confirm plan type (Professional/Team/Enterprise).\n   - Reactivation preserves all existing data and sync history.\n\n### Goodwill Resolution\n5. **Apply Missed-Month Credit**:\n   - For dunning failures where customer was not notified: Apply one-month credit (plan value) to account as goodwill.\n   - Admin Portal \u2192 Billing \u2192 Credits \u2192 Add Credit \u2192 Amount: [plan monthly cost] \u2192 Reason: \"Dunning notification failure \u2014 goodwill credit\".\n6. **Enable 30-Day Expiry Warning**:\n   - Admin \u2192 Account Settings \u2192 Billing Notifications \u2192 Enable: \"Card expiring in 30 days\" email.\n   - This prevents future dunning failures.\n\n### \"Still Being Charged After Cancellation\" Case\n7. **Verify Actual Cancellation Date**:\n   - Billing Console \u2192 Subscription \u2192 \"Effective Cancellation Date\".\n   - Charges before this date are valid; charges after are eligible for full refund.\n8. **Issue Refund for Post-Cancellation Charges**:\n   - Identify erroneous charge transaction IDs.\n   - Admin \u2192 Billing \u2192 Transactions \u2192 [Transaction ID] \u2192 \"Refund\" \u2192 Full Amount.\n   - Refund timeline: 3-5 business days depending on bank.\n\n## Authoritative Customer Response Template\n\"Dear Customer,\n\nThank you for contacting us about your CloudSync subscription issue. I've looked into your account and can see exactly what happened.\n\n**What Occurred:** Your subscription was suspended due to a payment failure (your card ending in XXXX expired). Our system sent dunning notifications to your billing email, but it appears these may not have reached you.\n\n**What We're Doing:**\n1. Your account has been fully reactivated \u2014 all your data is intact and sync is restored.\n2. We've applied a one-month credit of $XX to your account for the inconvenience.\n3. We've enabled proactive expiry warnings so you'll be notified 30 days before your card expires in future.\n\nPlease update your payment method at: portal.cloudsync.com/billing/payment-method to ensure uninterrupted service going forward.\n\nWe apologize for the disruption this caused to your workflow.\n\nWarm regards,\nTicketSense Billing Support\"\n",
+        "path": "D:\\GITHUB_ML\\21Nov2026\\intelligent_ticket_resolver\\intelligent_support\\knowledge_base\\kdi\\KDI-015_subscription_payment_method_update.md",
+        "score": 0.2344,
+        "excerpt": "Customer's CloudSync subscription was cancelled or suspended without their request. Account shows \"Suspended\" or \"Payment Failed\" status. Customer is still being charged for a cancelled subscription, or cannot access their data due to subscription lapse. - **Expired payment method**: Credit/debit card on file expired. Our billing system (Stripe) attempts 3 retries over 7 days (dunning cycle) before suspending the account. - **Bank declined**: Issuing bank blocked the transaction as \"suspicious activity\" (common with international charges or new subscription amounts). - **Billing email not delivered**: Dunning failure warnings sent to billing email which may be different from login email or may be filtering to spam."
+      },
+      {
+        "doc_type": "SOP",
+        "doc_id": "SOP-103",
+        "title": "SOP-103 account suspension reinstatement",
+        "content": "# SOP-103: Standard Operating Procedure \u2014 Account Suspension & Reinstatement\n\n## Scope\nApplicable when a customer's account has been suspended due to: payment failure (dunning cycle exhausted), terms of service violation flag, security lockout, or administrative hold. Also covers handling disputes where customer claims suspension was an error.\n\n## Classification & Routing\n- Category: Account / Billing\n- Primary Department: Account Security & Access\n- Urgency: High (customer locked out) / Low (self-reported compliance query)\n- SLA: First Response < 1 hour | Reinstatement Action < 2 hours (payment hold) or < 24 hours (ToS review)\n\n## Mandatory Procedure\n\n### Phase 1: Suspension Reason Identification\n1. **Admin Portal \u2192 Account Management \u2192 Search by email or account ID.**\n2. Identify suspension trigger from status tag:\n   - `DUNNING_FAILED` \u2014 Payment failed across all retry attempts (Day 1, Day 3, Day 7).\n   - `TOS_VIOLATION_FLAG` \u2014 Automated or manual flag for content/usage policy breach.\n   - `ADMIN_HOLD` \u2014 Manual hold placed by compliance or security team.\n   - `FRAUD_SUSPECTED` \u2014 Triggered by fraud detection engine (unusual login location, payment anomaly).\n3. **Do NOT reinstate** `TOS_VIOLATION_FLAG` or `FRAUD_SUSPECTED` accounts without supervisor approval.\n\n### Phase 2: Payment Failure Resolution\n1. Notify customer via email with link to update payment method: `portal.supportcorp.com/billing/payment-method`.\n2. Once customer updates payment method, trigger manual retry via Billing Console \u2192 Retry Charge.\n3. On successful charge: Set account status to `ACTIVE`. Access restored within 5 minutes.\n4. Send confirmation email: include charge amount, invoice link, and next billing date.\n5. Apply tag `DUNNING_REINSTATED` and log resolution note.\n\n### Phase 3: ToS / Fraud Hold Review\n1. Retrieve automated flag evidence from Security Console.\n2. If flag is confirmed as false-positive: Clear flag, reinstate account, apply `FALSE_POSITIVE_CLEARED` tag.\n3. If flag is legitimate violation: Escalate to Compliance Team (compliance@supportcorp.com) with case evidence. Do not reinstate without written approval.\n4. Customer communication: Acknowledge receipt, state review in progress (< 24 hours), do not reveal internal fraud scores.\n\n## Post-Resolution Actions\n- Apply resolution tag to ticket: `ACCT-REINSTATED` or `ACCT-SUSPENDED-CONFIRMED`.\n- If reinstated due to payment: Check if any scheduled jobs/automations were paused \u2014 trigger re-queue.\n- Offer customer a 7-day grace extension on annual plan if suspension was due to payment processing error on our side.\n",
+        "path": "D:\\GITHUB_ML\\21Nov2026\\intelligent_ticket_resolver\\intelligent_support\\knowledge_base\\sop\\SOP-103_account_suspension_reinstatement.md",
+        "score": 0.1432,
+        "excerpt": "Applicable when a customer's account has been suspended due to: payment failure (dunning cycle exhausted), terms of service violation flag, security lockout, or administrative hold. Also covers handling disputes where customer claims suspension was an error. - Category: Account / Billing - Primary Department: Account Security & Access - Urgency: High (customer locked out) / Low (self-reported compliance query)"
+      }
+    ],
+    "solution": "Dear Customer,\n\nThank you for contacting TicketSense Support regarding your inquiry.\n\n**Verified Solution from Prior Case (Ref: RES-8031):**\n\nReactivated subscription after customer updated credit card. Waived the missed month charge as goodwill. Added proactive billing alert emails 30 days before card expiry.\n\n\n**Action Steps:**\n- 1. Confirm subscription cancellation timestamp and dunning failure reason in Billing Console.\n- 2. Customer updates payment method at portal.supportcorp.com/billing/payment-method.\n- 3. Trigger manual charge retry via Billing Console.\n- 4. Apply one-month waiver credit of $12 to account as goodwill for failed notification.\n- 5. Enable 30-day card expiry warning email for customer account.\n\n\n\nThis case is managed by our **Billing & Finance** under TicketSense SLA. Please feel free to reach out if you need any additional clarification.\n\n\nWarm regards,\nTicketSense Support Intelligence",
+    "reopen_history": []
+  },
+  {
+    "ticket_id": "TCK-8B13E2",
+    "jira_key": "KAN-1007",
+    "jira_url": "https://grajeshvarma987.atlassian.net/browse/KAN-1007",
+    "user_id": "chowdary",
+    "user_name": "Chowdary",
+    "title": "payment change",
+    "description": "Can I change my payment method from monthly credit card to annual PayPal?",
+    "created_at": "2026-11-22T08:39:20.469667Z",
+    "status": "AI_RESOLVED",
+    "jira_status": "SYNCED_RESOLVED",
+    "classification": {
+      "category": "Billing",
+      "priority": "Low",
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "key_issue": "Can I change my payment method from monthly credit card to annual PayPal",
+      "escalation_keywords_detected": []
+    },
+    "routing": {
+      "primary_department": "Billing & Finance",
+      "backup_department": "Customer Accounts",
+      "needs_escalation": false,
+      "routing_confidence": 0.88,
+      "routing_reason": "Routed based on 'Billing' category with 'Low' priority classification."
+    },
+    "escalation": {
+      "escalation_needed": false,
+      "escalation_level": 1,
+      "reasons": [
+        "Routine customer inquiry within normal operating thresholds."
+      ],
+      "recommended_action": "Standard automated ticket resolution with frontline queue visibility."
+    },
+    "retrieved_knowledge": [
+      {
+        "doc_type": "Resolved Ticket",
+        "doc_id": "RES-8031",
+        "title": "Historical Case: My subscription was cancelled but I never requeste...",
+        "content": "Customer Issue: My subscription was cancelled but I never requested cancellation. I am still being charged.\nRoot Cause: Payment method on file expired causing dunning failure. Automated dunning cycle exhausted after 3 retries over 7 days, triggering account suspension. Customer was not aware expiry was approaching.\nSolution: Reactivated subscription after customer updated credit card. Waived the missed month charge as goodwill. Added proactive billing alert emails 30 days before card expiry.\nSteps: 1. Confirm subscription cancellation timestamp and dunning failure reason in Billing Console. 2. Customer updates payment method at portal.supportcorp.com/billing/payment-method. 3. Trigger manual charge retry via Billing Console. 4. Apply one-month waiver credit of $12 to account as goodwill for failed notification. 5. Enable 30-day card expiry warning email for customer account.",
+        "solution": "Reactivated subscription after customer updated credit card. Waived the missed month charge as goodwill. Added proactive billing alert emails 30 days before card expiry.",
+        "steps": [
+          "1. Confirm subscription cancellation timestamp and dunning failure reason in Billing Console.",
+          "2. Customer updates payment method at portal.supportcorp.com/billing/payment-method.",
+          "3. Trigger manual charge retry via Billing Console.",
+          "4. Apply one-month waiver credit of $12 to account as goodwill for failed notification.",
+          "5. Enable 30-day card expiry warning email for customer account."
+        ],
+        "path": "D:\\GITHUB_ML\\21Nov2026\\intelligent_ticket_resolver\\intelligent_support\\knowledge_base\\resolved_tickets\\historical_resolved_tickets.json",
+        "score": 0.2603,
+        "excerpt": "Customer Issue: My subscription was cancelled but I never requested cancellation. I am still being charged. Root Cause: Payment method on file expired causing dunning failure. Automated dunning cycle exhausted after 3 retries over 7 days, triggering account suspension. Customer was not aware expiry was approaching. Solution: Reactivated subscription after customer updated credit card. Waived the missed month charge as goodwill. Added proactive billing alert emails 30 days before card expiry. Steps: 1. Confirm subscription cancellation timestamp and dunning failure reason in Billing Console. 2. Customer updates payment method at portal.supportcorp.com/billing/payment-method. 3. Trigger manual charge retry via Billing Console. 4. Apply one-month waiver credit of $12 to account as goodwill for failed notification. 5. Enable 30-day card expiry warning email for customer account."
+      },
+      {
+        "doc_type": "KDI",
+        "doc_id": "KDI-015",
+        "title": "KDI-015 subscription payment method update",
+        "content": "# KDI-015: CloudSync \u2014 Subscription Payment Failure, Dunning & Reactivation\n\n## Problem Description\nCustomer's CloudSync subscription was cancelled or suspended without their request. Account shows \"Suspended\" or \"Payment Failed\" status. Customer is still being charged for a cancelled subscription, or cannot access their data due to subscription lapse.\n\n## Root Cause Analysis\n- **Expired payment method**: Credit/debit card on file expired. Our billing system (Stripe) attempts 3 retries over 7 days (dunning cycle) before suspending the account.\n- **Bank declined**: Issuing bank blocked the transaction as \"suspicious activity\" (common with international charges or new subscription amounts).\n- **Billing email not delivered**: Dunning failure warnings sent to billing email which may be different from login email or may be filtering to spam.\n- **PayPal billing agreement lapse**: PayPal pre-approved billing agreements require periodic re-authorization; agreement expired silently.\n- **Customer-initiated but unintended**: Cancellation triggered accidentally via self-service portal, or by another team member with account access.\n\n## Verified Step-by-Step Resolution\n\n### Account Reactivation\n1. **Verify Cancellation Reason**:\n   - Admin Portal \u2192 Billing Console \u2192 Account ID \u2192 Subscription History \u2192 Identify cancellation trigger (dunning_failed, customer_cancel, payment_declined).\n2. **Update Payment Method**:\n   - Customer Portal: portal.cloudsync.com/billing/payment-method\n   - Add new card or update expiry date.\n   - Card must pass Luhn check and 3D Secure authorization.\n3. **Manual Charge Retry**:\n   - After customer updates payment: Admin Portal \u2192 Billing Console \u2192 Subscription \u2192 \"Retry Payment\" button.\n   - Alternatively, customer can initiate from portal.cloudsync.com/billing/retry-payment.\n4. **Reactivate Subscription**:\n   - If subscription was fully cancelled (not just suspended): Admin \u2192 Billing \u2192 \"Reactivate Subscription\" \u2192 Confirm plan type (Professional/Team/Enterprise).\n   - Reactivation preserves all existing data and sync history.\n\n### Goodwill Resolution\n5. **Apply Missed-Month Credit**:\n   - For dunning failures where customer was not notified: Apply one-month credit (plan value) to account as goodwill.\n   - Admin Portal \u2192 Billing \u2192 Credits \u2192 Add Credit \u2192 Amount: [plan monthly cost] \u2192 Reason: \"Dunning notification failure \u2014 goodwill credit\".\n6. **Enable 30-Day Expiry Warning**:\n   - Admin \u2192 Account Settings \u2192 Billing Notifications \u2192 Enable: \"Card expiring in 30 days\" email.\n   - This prevents future dunning failures.\n\n### \"Still Being Charged After Cancellation\" Case\n7. **Verify Actual Cancellation Date**:\n   - Billing Console \u2192 Subscription \u2192 \"Effective Cancellation Date\".\n   - Charges before this date are valid; charges after are eligible for full refund.\n8. **Issue Refund for Post-Cancellation Charges**:\n   - Identify erroneous charge transaction IDs.\n   - Admin \u2192 Billing \u2192 Transactions \u2192 [Transaction ID] \u2192 \"Refund\" \u2192 Full Amount.\n   - Refund timeline: 3-5 business days depending on bank.\n\n## Authoritative Customer Response Template\n\"Dear Customer,\n\nThank you for contacting us about your CloudSync subscription issue. I've looked into your account and can see exactly what happened.\n\n**What Occurred:** Your subscription was suspended due to a payment failure (your card ending in XXXX expired). Our system sent dunning notifications to your billing email, but it appears these may not have reached you.\n\n**What We're Doing:**\n1. Your account has been fully reactivated \u2014 all your data is intact and sync is restored.\n2. We've applied a one-month credit of $XX to your account for the inconvenience.\n3. We've enabled proactive expiry warnings so you'll be notified 30 days before your card expires in future.\n\nPlease update your payment method at: portal.cloudsync.com/billing/payment-method to ensure uninterrupted service going forward.\n\nWe apologize for the disruption this caused to your workflow.\n\nWarm regards,\nTicketSense Billing Support\"\n",
+        "path": "D:\\GITHUB_ML\\21Nov2026\\intelligent_ticket_resolver\\intelligent_support\\knowledge_base\\kdi\\KDI-015_subscription_payment_method_update.md",
+        "score": 0.2344,
+        "excerpt": "Customer's CloudSync subscription was cancelled or suspended without their request. Account shows \"Suspended\" or \"Payment Failed\" status. Customer is still being charged for a cancelled subscription, or cannot access their data due to subscription lapse. - **Expired payment method**: Credit/debit card on file expired. Our billing system (Stripe) attempts 3 retries over 7 days (dunning cycle) before suspending the account. - **Bank declined**: Issuing bank blocked the transaction as \"suspicious activity\" (common with international charges or new subscription amounts). - **Billing email not delivered**: Dunning failure warnings sent to billing email which may be different from login email or may be filtering to spam."
+      },
+      {
+        "doc_type": "SOP",
+        "doc_id": "SOP-103",
+        "title": "SOP-103 account suspension reinstatement",
+        "content": "# SOP-103: Standard Operating Procedure \u2014 Account Suspension & Reinstatement\n\n## Scope\nApplicable when a customer's account has been suspended due to: payment failure (dunning cycle exhausted), terms of service violation flag, security lockout, or administrative hold. Also covers handling disputes where customer claims suspension was an error.\n\n## Classification & Routing\n- Category: Account / Billing\n- Primary Department: Account Security & Access\n- Urgency: High (customer locked out) / Low (self-reported compliance query)\n- SLA: First Response < 1 hour | Reinstatement Action < 2 hours (payment hold) or < 24 hours (ToS review)\n\n## Mandatory Procedure\n\n### Phase 1: Suspension Reason Identification\n1. **Admin Portal \u2192 Account Management \u2192 Search by email or account ID.**\n2. Identify suspension trigger from status tag:\n   - `DUNNING_FAILED` \u2014 Payment failed across all retry attempts (Day 1, Day 3, Day 7).\n   - `TOS_VIOLATION_FLAG` \u2014 Automated or manual flag for content/usage policy breach.\n   - `ADMIN_HOLD` \u2014 Manual hold placed by compliance or security team.\n   - `FRAUD_SUSPECTED` \u2014 Triggered by fraud detection engine (unusual login location, payment anomaly).\n3. **Do NOT reinstate** `TOS_VIOLATION_FLAG` or `FRAUD_SUSPECTED` accounts without supervisor approval.\n\n### Phase 2: Payment Failure Resolution\n1. Notify customer via email with link to update payment method: `portal.supportcorp.com/billing/payment-method`.\n2. Once customer updates payment method, trigger manual retry via Billing Console \u2192 Retry Charge.\n3. On successful charge: Set account status to `ACTIVE`. Access restored within 5 minutes.\n4. Send confirmation email: include charge amount, invoice link, and next billing date.\n5. Apply tag `DUNNING_REINSTATED` and log resolution note.\n\n### Phase 3: ToS / Fraud Hold Review\n1. Retrieve automated flag evidence from Security Console.\n2. If flag is confirmed as false-positive: Clear flag, reinstate account, apply `FALSE_POSITIVE_CLEARED` tag.\n3. If flag is legitimate violation: Escalate to Compliance Team (compliance@supportcorp.com) with case evidence. Do not reinstate without written approval.\n4. Customer communication: Acknowledge receipt, state review in progress (< 24 hours), do not reveal internal fraud scores.\n\n## Post-Resolution Actions\n- Apply resolution tag to ticket: `ACCT-REINSTATED` or `ACCT-SUSPENDED-CONFIRMED`.\n- If reinstated due to payment: Check if any scheduled jobs/automations were paused \u2014 trigger re-queue.\n- Offer customer a 7-day grace extension on annual plan if suspension was due to payment processing error on our side.\n",
+        "path": "D:\\GITHUB_ML\\21Nov2026\\intelligent_ticket_resolver\\intelligent_support\\knowledge_base\\sop\\SOP-103_account_suspension_reinstatement.md",
+        "score": 0.1432,
+        "excerpt": "Applicable when a customer's account has been suspended due to: payment failure (dunning cycle exhausted), terms of service violation flag, security lockout, or administrative hold. Also covers handling disputes where customer claims suspension was an error. - Category: Account / Billing - Primary Department: Account Security & Access - Urgency: High (customer locked out) / Low (self-reported compliance query)"
+      }
+    ],
+    "solution": "Dear Customer,\n\nThank you for contacting TicketSense Support regarding your inquiry.\n\n**Verified Solution from Prior Case (Ref: RES-8031):**\n\nReactivated subscription after customer updated credit card. Waived the missed month charge as goodwill. Added proactive billing alert emails 30 days before card expiry.\n\n\n**Action Steps:**\n- 1. Confirm subscription cancellation timestamp and dunning failure reason in Billing Console.\n- 2. Customer updates payment method at portal.supportcorp.com/billing/payment-method.\n- 3. Trigger manual charge retry via Billing Console.\n- 4. Apply one-month waiver credit of $12 to account as goodwill for failed notification.\n- 5. Enable 30-day card expiry warning email for customer account.\n\n\n\nThis case is managed by our **Billing & Finance** under TicketSense SLA. Please feel free to reach out if you need any additional clarification.\n\n\nWarm regards,\nTicketSense Support Intelligence",
+    "reopen_history": []
+  },
+  {
     "ticket_id": "TCK-16C5D3",
     "jira_key": "JIRA-4806",
     "user_id": "chowdary",

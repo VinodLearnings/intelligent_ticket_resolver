@@ -53,6 +53,8 @@ st.set_page_config(
     }
 )
 
+DEFAULT_MODEL = "google/gemma-3-27b-it"
+
 # Persistent Data Storage Paths
 DATA_DIR = os.path.join(BASE_DIR, "data")
 os.makedirs(DATA_DIR, exist_ok=True)
@@ -128,18 +130,35 @@ def save_jira_config(cfg: Dict[str, Any]):
         json.dump(cfg, f, indent=2)
 
 def load_admin_config() -> Dict[str, Any]:
+    """Load persisted settings, with environment secrets taking precedence."""
+    cfg = {
+        "provider": "Hugging Face (Inference API)",
+        "model_name": DEFAULT_MODEL,
+        "token": "",
+        "gemini_key": ""
+    }
+
     if os.path.exists(ADMIN_CONFIG_PATH):
         try:
             with open(ADMIN_CONFIG_PATH, "r", encoding="utf-8") as f:
-                return json.load(f)
-        except Exception:
+                saved_cfg = json.load(f)
+            if isinstance(saved_cfg, dict):
+                cfg.update(saved_cfg)
+        except (OSError, json.JSONDecodeError):
             pass
-    return {
-        "provider": "Hugging Face (Inference API)",
-        "model_name": "meta-llama/Llama-3.1-8B-Instruct",
-        "token": os.environ.get("HF_TOKEN", "") or os.environ.get("HUGGINGFACEHUB_API_TOKEN", ""),
-        "gemini_key": os.environ.get("GEMINI_API_KEY", "")
-    }
+
+    # Migrate the previous Llama default to the model used in your notebook.
+    if not cfg.get("model_name") or cfg.get("model_name") == "meta-llama/Llama-3.1-8B-Instruct":
+        cfg["model_name"] = DEFAULT_MODEL
+
+    # Prefer environment / Streamlit secrets over values saved in JSON.
+    cfg["token"] = (
+        os.environ.get("HF_TOKEN")
+        or os.environ.get("HUGGINGFACEHUB_API_TOKEN")
+        or cfg.get("token", "")
+    )
+    cfg["gemini_key"] = os.environ.get("GEMINI_API_KEY") or cfg.get("gemini_key", "")
+    return cfg
 
 def save_admin_config(cfg: Dict[str, Any]):
     with open(ADMIN_CONFIG_PATH, "w", encoding="utf-8") as f:
@@ -223,10 +242,14 @@ def sync_to_jira(title: str, description: str, solution: str, project_key: str =
 # Session State Initialization
 if "orchestrator" not in st.session_state:
     adm_cfg = load_admin_config()
+    hf_token = adm_cfg.get("token") or None
+    model_name = adm_cfg.get("model_name") or DEFAULT_MODEL
+
+    # IntelligentSupportOrchestrator accepts hf_token and model_name.
+    # Gemini credentials, if configured, are handled by the HF client layer.
     st.session_state.orchestrator = IntelligentSupportOrchestrator(
-        hf_token=adm_cfg.get("token"),
-        model_name=adm_cfg.get("model_name", "meta-llama/Llama-3.1-8B-Instruct"),
-        gemini_key=adm_cfg.get("gemini_key", "")
+        hf_token=hf_token,
+        model_name=model_name
     )
 
 if "current_user" not in st.session_state:
@@ -1636,15 +1659,27 @@ elif user["role"] == "admin":
     # ── Tab 3: LLM Settings ──
     with tab_llm:
         st.markdown('<div class="ts-section-header"><span>⚙️</span> LLM Tokens & Active Model Control</div>', unsafe_allow_html=True)
-        st.markdown('<p style="color:#64748B; font-size:0.88rem; margin-bottom:16px;">Configure your AI provider. The system cascades: HF Chat API → HF HTTP API → Gemini → Offline Synthesis.</p>', unsafe_allow_html=True)
+        st.markdown('<p style="color:#64748B; font-size:0.88rem; margin-bottom:16px;">Configure your AI provider. Hugging Face is the primary provider; configured fallback providers are handled by the AI client.</p>', unsafe_allow_html=True)
         adm_cfg = load_admin_config()
 
         with st.form("llm_admin_form"):
             provider = st.selectbox("Provider", ["Hugging Face (Inference API)", "Google Gemini", "OpenAI"],
                                     index=0 if "Hugging" in adm_cfg.get("provider", "") else (1 if "Gemini" in adm_cfg.get("provider", "") else 2))
-            model_options = list(RECOMMENDED_MODELS.keys()) + ["OpenAI gpt-4o"]
-            selected_model = st.selectbox("Target Model", model_options, index=0)
-            model_id = RECOMMENDED_MODELS.get(selected_model, "gpt-4o")
+            model_options = ["Google Gemma 3 27B IT"] + [
+                name for name in RECOMMENDED_MODELS.keys()
+                if name != "Google Gemma 3 27B IT"
+            ] + ["OpenAI gpt-4o"]
+            model_to_id = dict(RECOMMENDED_MODELS)
+            model_to_id["Google Gemma 3 27B IT"] = DEFAULT_MODEL
+            model_to_label = {value: key for key, value in model_to_id.items()}
+            saved_model = adm_cfg.get("model_name", DEFAULT_MODEL)
+            default_label = model_to_label.get(saved_model, "Google Gemma 3 27B IT")
+            selected_model = st.selectbox(
+                "Target Model",
+                model_options,
+                index=model_options.index(default_label)
+            )
+            model_id = model_to_id.get(selected_model, DEFAULT_MODEL)
 
             tok_col1, tok_col2 = st.columns(2)
             with tok_col1:
@@ -1663,6 +1698,9 @@ elif user["role"] == "admin":
                     "gemini_key": gemini_val.strip()
                 }
                 save_admin_config(new_adm_cfg)
+                if token_val.strip():
+                    os.environ["HF_TOKEN"] = token_val.strip()
+                    os.environ["HUGGINGFACEHUB_API_TOKEN"] = token_val.strip()
                 st.session_state.orchestrator.hf_client.set_token(token_val.strip())
                 st.session_state.orchestrator.hf_client.set_model(model_id)
                 if hasattr(st.session_state.orchestrator.hf_client, 'set_gemini_key'):
@@ -1693,7 +1731,7 @@ elif user["role"] == "admin":
           <div style="font-size:0.82rem; color:#475569;">
             <strong>Active Provider:</strong> {active_provider}
             &nbsp;&nbsp;|&nbsp;&nbsp;
-            <strong>Fallback Chain:</strong> HF Chat → HF HTTP → Gemini → Offline
+            <strong>Primary Model:</strong> Hugging Face Inference API
           </div>
         </div>
         """, unsafe_allow_html=True)
