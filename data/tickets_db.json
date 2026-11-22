@@ -1,0 +1,301 @@
+[
+  {
+    "ticket_id": "TCK-16C5D3",
+    "jira_key": "JIRA-4806",
+    "user_id": "chowdary",
+    "user_name": "Chowdary",
+    "title": "order issue",
+    "description": "Regarding my recent order: Crisp text rendering and HDR looks magnificent. Best purchase this year.",
+    "created_at": "2026-11-21T16:17:58.012636Z",
+    "status": "AI_RESOLVED",
+    "jira_status": "SYNCED_RESOLVED",
+    "classification": {
+      "category": "General",
+      "priority": "Low",
+      "sentiment_label": "positive",
+      "sentiment_score": 1.0,
+      "key_issue": "Regarding my recent order: Crisp text rendering and HDR looks magnificent",
+      "escalation_keywords_detected": []
+    },
+    "routing": {
+      "primary_department": "General Support",
+      "backup_department": "Help Desk",
+      "needs_escalation": false,
+      "routing_confidence": 0.88,
+      "routing_reason": "Routed based on 'General' category with 'Low' priority classification."
+    },
+    "escalation": {
+      "escalation_needed": false,
+      "escalation_level": 1,
+      "reasons": [
+        "Routine customer inquiry within normal operating thresholds."
+      ],
+      "recommended_action": "Standard automated ticket resolution with frontline queue visibility."
+    },
+    "retrieved_knowledge": [
+      {
+        "doc_type": "Resolved Ticket",
+        "doc_id": "RES-8025",
+        "title": "Historical Case: Could you clarify whether cloud backup is encrypte...",
+        "score": 0.0677,
+        "excerpt": "Customer Issue: Could you clarify whether cloud backup is encrypted at rest? Root Cause: Customer conducting periodic vendor security and compliance review regarding cloud backup storage. Solution: Confirmed AES-256 at rest with AWS KMS / FIPS 140-2 Level 3 HSM and TLS 1.3 in transit. Provided direct link to official Security Whitepaper and SOC 2 Type II audit certification. Steps: 1. Confirm CloudSync backup encryption standard (AES-256-GCM). 2. Confirm in-transit encryption (TLS 1.3 with Perfect Forward Secrecy). 3. Reference SOC 2 Type II and ISO 27001 certifications. 4. Provide security portal link https://cloudsync.internal/security."
+      },
+      {
+        "doc_type": "Resolved Ticket",
+        "doc_id": "RES-8015",
+        "title": "Historical Case: Package delivered in torn packaging and the intern...",
+        "score": 0.0378,
+        "excerpt": "Customer Issue: Package delivered in torn packaging and the internal seal was broken. Missing power adapter. Root Cause: Carrier transit damage and package tampering during regional hub sorting. Solution: Filed carrier damage claim with carrier tracking ORD-94812. Immediately dispatched an expedited missing accessory package via priority courier. Steps: 1. Verify package photos uploaded by customer. 2. Initiate carrier claim #CLM-4019. 3. Create replacement order for PowerBrick 65W with free 1-day shipping. 4. Credited $20 courtesy credit to customer account for inconvenience."
+      },
+      {
+        "doc_type": "SOP",
+        "doc_id": "SOP-102",
+        "title": "SOP-102 defective hardware replacement",
+        "score": 0.0311,
+        "excerpt": "Damaged goods, cracked screens, sparks/electrical hazard, physical defects out-of-the-box. If spark, smoke, or fire risk is reported: Immediately elevate to Escalation Level 3 and alert Safety Officer within 15 minutes. 1. **Intake & Hazard Tagging**: - Flag ticket as `URGENT_SAFETY_HAZARD` if physical safety is involved."
+      }
+    ],
+    "solution": "Dear Customer,\n\nThank you for contacting TicketSense Support regarding your inquiry.\n\n**Verified Solution from Prior Case (Ref: RES-8025):**\n\nConfirmed AES-256 at rest with AWS KMS / FIPS 140-2 Level 3 HSM and TLS 1.3 in transit. Provided direct link to official Security Whitepaper and SOC 2 Type II audit certification.\n\n\n**Action Steps:**\n- 1. Confirm CloudSync backup encryption standard (AES-256-GCM).\n- 2. Confirm in-transit encryption (TLS 1.3 with Perfect Forward Secrecy).\n- 3. Reference SOC 2 Type II and ISO 27001 certifications.\n- 4. Provide security portal link https://cloudsync.internal/security.\n\n\n\nThis case is managed by our **General Support** under TicketSense SLA. Please feel free to reach out if you need any additional clarification.\n\n\nWarm regards,\nTicketSense Support Intelligence"
+  },
+  {
+    "ticket_id": "TCK-F3B2DC",
+    "jira_key": "JIRA-4805",
+    "user_id": "chowdary",
+    "user_name": "Chowdary",
+    "title": "EchoPods Pro is astonishing for the price",
+    "description": "The sound quality on EchoPods Pro is astonishing for the price. Best headphones I have owned.",
+    "created_at": "2026-11-21T16:17:22.063180Z",
+    "status": "AI_RESOLVED",
+    "jira_status": "SYNCED_RESOLVED",
+    "classification": {
+      "category": "General",
+      "priority": "Low",
+      "sentiment_label": "positive",
+      "sentiment_score": 1.0,
+      "key_issue": "The sound quality on EchoPods Pro is astonishing for the price",
+      "escalation_keywords_detected": []
+    },
+    "routing": {
+      "primary_department": "General Support",
+      "backup_department": "Help Desk",
+      "needs_escalation": false,
+      "routing_confidence": 0.88,
+      "routing_reason": "Routed based on 'General' category with 'Low' priority classification."
+    },
+    "escalation": {
+      "escalation_needed": false,
+      "escalation_level": 1,
+      "reasons": [
+        "Routine customer inquiry within normal operating thresholds."
+      ],
+      "recommended_action": "Standard automated ticket resolution with frontline queue visibility."
+    },
+    "retrieved_knowledge": [
+      {
+        "doc_type": "Resolved Ticket",
+        "doc_id": "RES-8024",
+        "title": "Historical Case: Audio latency is awful during gaming sessions on E...",
+        "score": 0.3469,
+        "excerpt": "Customer Issue: Audio latency is awful during gaming sessions on EchoPods Pro. Mic is also very quiet. Root Cause: Windows default audio profile was selecting Hands-Free AG Audio mode instead of Stereo + Low Latency aptX. Solution: Configured sound settings in Windows Control Panel -> Disable 'EchoPods Hands-Free Telephony' under services, enabling pure Stereo and microphone boosting to +10dB. Steps: 1. Open Control Panel -> Devices and Printers -> EchoPods Pro -> Properties. 2. Switch to Services tab -> Uncheck 'Handsfree Telephony'. 3. Set Sound Settings default device to 'EchoPods Pro Stereo'. 4. In game settings, set voice input device to standalone microphone or select Boost +10dB."
+      },
+      {
+        "doc_type": "KDI",
+        "doc_id": "KDI-002",
+        "title": "KDI-002 battery drain troubleshooting",
+        "score": 0.0726,
+        "excerpt": "Device battery (Smart Watch V2, EchoPods Pro, UltraBook 15) drains in under 2-3 hours instead of the advertised 8-24 hour window. - Continuous high-polling background sensor synchronization (continuous heart-rate, high GPS refresh rate). - Active Noise Cancellation (ANC) calibration looping. - Uncalibrated lithium-ion battery gauge reporting erroneous 0% triggers."
+      }
+    ],
+    "solution": "Dear Customer,\n\nThank you for contacting TicketSense Support regarding your inquiry.\n\n**Verified Solution from Prior Case (Ref: RES-8024):**\n\nConfigured sound settings in Windows Control Panel -> Disable 'EchoPods Hands-Free Telephony' under services, enabling pure Stereo and microphone boosting to +10dB.\n\n\n**Action Steps:**\n- 1. Open Control Panel -> Devices and Printers -> EchoPods Pro -> Properties.\n- 2. Switch to Services tab -> Uncheck 'Handsfree Telephony'.\n- 3. Set Sound Settings default device to 'EchoPods Pro Stereo'.\n- 4. In game settings, set voice input device to standalone microphone or select Boost +10dB.\n\n\n\nThis case is managed by our **General Support** under TicketSense SLA. Please feel free to reach out if you need any additional clarification.\n\n\nWarm regards,\nTicketSense Support Intelligence"
+  },
+  {
+    "ticket_id": "TCK-ADF4B7",
+    "jira_key": "JIRA-4804",
+    "user_id": "chowdary",
+    "user_name": "Chowdary",
+    "title": "Live Test Ticket",
+    "description": "Could you clarify whether cloud backup is encrypted at rest?",
+    "created_at": "2026-11-21T16:14:57.042238Z",
+    "status": "AI_RESOLVED",
+    "jira_status": "SYNCED_RESOLVED",
+    "classification": {
+      "category": "General",
+      "priority": "Low",
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "key_issue": "Could you clarify whether cloud backup is encrypted at rest",
+      "escalation_keywords_detected": []
+    },
+    "routing": {
+      "primary_department": "General Support",
+      "backup_department": "Help Desk",
+      "needs_escalation": false,
+      "routing_confidence": 0.88,
+      "routing_reason": "Routed based on 'General' category with 'Low' priority classification."
+    },
+    "escalation": {
+      "escalation_needed": false,
+      "escalation_level": 1,
+      "reasons": [
+        "Routine customer inquiry within normal operating thresholds."
+      ],
+      "recommended_action": "Standard automated ticket resolution with frontline queue visibility."
+    },
+    "retrieved_knowledge": [
+      {
+        "doc_type": "Resolved Ticket",
+        "doc_id": "RES-8025",
+        "title": "Historical Case: Could you clarify whether cloud backup is encrypte...",
+        "score": 0.3401,
+        "excerpt": "Customer Issue: Could you clarify whether cloud backup is encrypted at rest? Root Cause: Customer conducting periodic vendor security and compliance review regarding cloud backup storage. Solution: Confirmed AES-256 at rest with AWS KMS / FIPS 140-2 Level 3 HSM and TLS 1.3 in transit. Provided direct link to official Security Whitepaper and SOC 2 Type II audit certification. Steps: 1. Confirm CloudSync backup encryption standard (AES-256-GCM). 2. Confirm in-transit encryption (TLS 1.3 with Perfect Forward Secrecy). 3. Reference SOC 2 Type II and ISO 27001 certifications. 4. Provide security portal link https://cloudsync.internal/security."
+      },
+      {
+        "doc_type": "KDI",
+        "doc_id": "KDI-005",
+        "title": "KDI-005 cloud backup encryption security",
+        "score": 0.1845,
+        "excerpt": "Clarification on encryption standards, cryptographic security at rest and in transit, and compliance frameworks for CloudSync and enterprise cloud backups. - **Algorithm**: Advanced Encryption Standard with 256-bit keys (AES-256-GCM). - **Key Management**: Hardware Security Modules (HSMs) certified to FIPS 140-2 Level 3. - **Envelope Encryption**: Each backup payload is encrypted using a unique individual Data Encryption Key (DEK). The DEK is encrypted under a customer-specific Key Encryption Key (KEK) managed in cloud KMS."
+      },
+      {
+        "doc_type": "SOP",
+        "doc_id": "SOP-104",
+        "title": "SOP-104 data security compliance inquiry",
+        "score": 0.0375,
+        "excerpt": "Handling customer inquiries concerning data encryption at rest, encryption in transit, SOC 2 compliance, and security certifications. - Category: General / Technical - Primary Department: Security & Compliance - Urgency: Low / Informational"
+      }
+    ],
+    "solution": "Dear Customer,\n\nThank you for contacting TicketSense Support regarding your inquiry.\n\n**Verified Solution from Prior Case (Ref: RES-8025):**\n\nConfirmed AES-256 at rest with AWS KMS / FIPS 140-2 Level 3 HSM and TLS 1.3 in transit. Provided direct link to official Security Whitepaper and SOC 2 Type II audit certification.\n\n\n**Action Steps:**\n- 1. Confirm CloudSync backup encryption standard (AES-256-GCM).\n- 2. Confirm in-transit encryption (TLS 1.3 with Perfect Forward Secrecy).\n- 3. Reference SOC 2 Type II and ISO 27001 certifications.\n- 4. Provide security portal link https://cloudsync.internal/security.\n\n\n\nThis case is managed by our **General Support** under TicketSense SLA. Please feel free to reach out if you need any additional clarification.\n\n\nWarm regards,\nTicketSense Support Intelligence"
+  },
+  {
+    "ticket_id": "TCK-018DA7",
+    "jira_key": "JIRA-4803",
+    "user_id": "chowdary",
+    "user_name": "Chowdary",
+    "title": "Cloud Backup Encryption",
+    "description": "Could you clarify whether cloud backup is encrypted at rest?",
+    "created_at": "2026-11-21T16:09:40.144488Z",
+    "status": "AI_RESOLVED",
+    "jira_status": "SYNCED_RESOLVED",
+    "classification": {
+      "category": "General",
+      "priority": "Low",
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "key_issue": "Could you clarify whether cloud backup is encrypted at rest",
+      "escalation_keywords_detected": []
+    },
+    "routing": {
+      "primary_department": "General Support",
+      "backup_department": "Help Desk",
+      "needs_escalation": false,
+      "routing_confidence": 0.88,
+      "routing_reason": "Routed based on 'General' category with 'Low' priority classification."
+    },
+    "escalation": {
+      "escalation_needed": false,
+      "escalation_level": 1,
+      "reasons": [
+        "Routine customer inquiry within normal operating thresholds."
+      ],
+      "recommended_action": "Standard automated ticket resolution with frontline queue visibility."
+    },
+    "retrieved_knowledge": [
+      {
+        "doc_type": "Resolved Ticket",
+        "doc_id": "RES-8025",
+        "title": "Historical Case: Could you clarify whether cloud backup is encrypte...",
+        "score": 0.3401,
+        "excerpt": "Customer Issue: Could you clarify whether cloud backup is encrypted at rest? Root Cause: Customer conducting periodic vendor security and compliance review regarding cloud backup storage. Solution: Confirmed AES-256 at rest with AWS KMS / FIPS 140-2 Level 3 HSM and TLS 1.3 in transit. Provided direct link to official Security Whitepaper and SOC 2 Type II audit certification. Steps: 1. Confirm CloudSync backup encryption standard (AES-256-GCM). 2. Confirm in-transit encryption (TLS 1.3 with Perfect Forward Secrecy). 3. Reference SOC 2 Type II and ISO 27001 certifications. 4. Provide security portal link https://cloudsync.internal/security."
+      },
+      {
+        "doc_type": "KDI",
+        "doc_id": "KDI-005",
+        "title": "KDI-005 cloud backup encryption security",
+        "score": 0.1845,
+        "excerpt": "Clarification on encryption standards, cryptographic security at rest and in transit, and compliance frameworks for CloudSync and enterprise cloud backups. - **Algorithm**: Advanced Encryption Standard with 256-bit keys (AES-256-GCM). - **Key Management**: Hardware Security Modules (HSMs) certified to FIPS 140-2 Level 3. - **Envelope Encryption**: Each backup payload is encrypted using a unique individual Data Encryption Key (DEK). The DEK is encrypted under a customer-specific Key Encryption Key (KEK) managed in cloud KMS."
+      },
+      {
+        "doc_type": "SOP",
+        "doc_id": "SOP-104",
+        "title": "SOP-104 data security compliance inquiry",
+        "score": 0.0375,
+        "excerpt": "Handling customer inquiries concerning data encryption at rest, encryption in transit, SOC 2 compliance, and security certifications. - Category: General / Technical - Primary Department: Security & Compliance - Urgency: Low / Informational"
+      }
+    ],
+    "solution": "Dear Customer,\n\nThank you for contacting TicketSense Support regarding your inquiry.\n\n**Verified Solution from Prior Case (Ref: RES-8025):**\n\nConfirmed AES-256 at rest with AWS KMS / FIPS 140-2 Level 3 HSM and TLS 1.3 in transit. Provided direct link to official Security Whitepaper and SOC 2 Type II audit certification.\n\n\n**Action Steps:**\n- 1. Confirm CloudSync backup encryption standard (AES-256-GCM).\n- 2. Confirm in-transit encryption (TLS 1.3 with Perfect Forward Secrecy).\n- 3. Reference SOC 2 Type II and ISO 27001 certifications.\n- 4. Provide security portal link https://cloudsync.internal/security.\n\n\n\nThis case is managed by our **General Support** under TicketSense SLA. Please feel free to reach out if you need any additional clarification.\n\n\nWarm regards,\nTicketSense Support Intelligence"
+  },
+  {
+    "ticket_id": "TCK-1001",
+    "jira_key": "JIRA-4812",
+    "user_id": "chowdary",
+    "user_name": "Chowdary",
+    "title": "Duplicate Billing Charge Refund",
+    "description": "I was billed twice on my credit card for the same subscription. Please refund immediately.",
+    "created_at": "2026-11-21T18:30:00Z",
+    "status": "AI_RESOLVED",
+    "jira_status": "SYNCED_RESOLVED",
+    "classification": {
+      "category": "Billing",
+      "priority": "Urgent",
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "key_issue": "Duplicate subscription charge on credit card"
+    },
+    "routing": {
+      "primary_department": "Escalation & Crisis Team",
+      "backup_department": "Billing & Finance",
+      "routing_confidence": 0.98
+    },
+    "escalation": {
+      "escalation_level": 3,
+      "escalation_needed": true,
+      "recommended_action": "Immediate reversal executed. Supervisor alert dispatched."
+    },
+    "retrieved_knowledge": [
+      {
+        "doc_type": "SOP",
+        "doc_id": "SOP-101",
+        "title": "SOP-101 duplicate billing refund",
+        "score": 0.171
+      }
+    ],
+    "solution": "Immediate refund reversal initiated for transaction #REV-8842 as per SOP-101. Standard 3-5 business day bank credit timeframe. Subscribed account remains active."
+  },
+  {
+    "ticket_id": "TCK-1002",
+    "jira_key": "JIRA-4813",
+    "user_id": "chowdary",
+    "user_name": "Chowdary",
+    "title": "Bluetooth Mouse Disconnection Loop",
+    "description": "Bluetooth mouse keeps disconnecting every 5 minutes from my laptop during work.",
+    "created_at": "2026-11-21T19:15:00Z",
+    "status": "AI_RESOLVED",
+    "jira_status": "SYNCED_RESOLVED",
+    "classification": {
+      "category": "Technical",
+      "priority": "Low",
+      "sentiment_label": "neutral",
+      "sentiment_score": 0.0,
+      "key_issue": "Bluetooth mouse frequent disconnection"
+    },
+    "routing": {
+      "primary_department": "Technical Support",
+      "backup_department": "Tier 2 Engineering",
+      "routing_confidence": 0.88
+    },
+    "escalation": {
+      "escalation_level": 1,
+      "escalation_needed": false,
+      "recommended_action": "Standard automated ticket resolution."
+    },
+    "retrieved_knowledge": [
+      {
+        "doc_type": "KDI",
+        "doc_id": "KDI-001",
+        "title": "KDI-001 bluetooth connectivity",
+        "score": 0.313
+      }
+    ],
+    "solution": "Verified Resolution Steps (KDI-001): 1. Clear Bluetooth adapter power-saving sleep toggle in Device Manager. 2. Re-pair device holding pairing button for 10s. 3. Avoid USB 3.0 port radio frequency interference."
+  }
+]

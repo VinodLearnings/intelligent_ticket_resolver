@@ -1,0 +1,20 @@
+{
+  "vinod": {
+    "id": "vinod",
+    "username": "vinod",
+    "password": "temp",
+    "name": "Vinod",
+    "role": "admin",
+    "title": "System Lead & Support Administrator",
+    "avatar": "\ud83d\udc51"
+  },
+  "chowdary": {
+    "id": "chowdary",
+    "username": "chowdary",
+    "password": "temp",
+    "name": "Chowdary",
+    "role": "user",
+    "title": "Customer / Product User",
+    "avatar": "\ud83d\udc64"
+  }
+}

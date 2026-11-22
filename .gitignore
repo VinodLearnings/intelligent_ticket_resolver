@@ -1,0 +1,73 @@
+# .gitignore — TicketSense: Multi-Agent Support Intelligence Platform
+
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# ─── Virtual Environments ─────────────────────────────────────────────────────
+.env
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ─── Secrets & Credentials ────────────────────────────────────────────────────
+# DO NOT commit credentials — use environment variables
+.env
+.env.local
+.env.production
+data/jira_config.json
+data/admin_config.json
+
+# ─── IDE & Editor ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ─── Streamlit ────────────────────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ─── Generated / Runtime Data ─────────────────────────────────────────────────
+# Keep data/ tracked EXCEPT sensitive runtime configs
+data/jira_polling.log
+data/processed_jira_issues.json
+data/polling_status.json
+# Uncomment to also exclude ticket database from commits:
+# data/tickets_db.json
+TicketSense_Assessment.md
+
+# ─── ML Training Artifacts ────────────────────────────────────────────────────
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.pkl
+*.npy
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── Notebooks (optional — remove if you want to track them) ──────────────────
+# *.ipynb
+# .ipynb_checkpoints/
+
+# ─── OS / Misc ────────────────────────────────────────────────────────────────
+*.bak
+*.tmp
+*.swp
+~$*

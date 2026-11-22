@@ -1,0 +1,134 @@
+[
+  {
+    "ticket_id": "RES-8012",
+    "customer_issue": "Cannot reset password, reset link email never arrives in inbox or spam.",
+    "category": "Account",
+    "root_cause": "Customer's corporate email domain had a strict DMARC/SPF quarantine policy filtering automated transactional emails.",
+    "verified_solution": "Whitelisted sending domain @identity.supportcorp.com in corporate gateway. Manually generated a secure one-time temporary activation link via admin portal and sent via verified SMS.",
+    "resolution_steps": [
+      "1. Check transactional email bounce logs in SendGrid for customer email.",
+      "2. Confirm DNS SPF/DMARC pass status.",
+      "3. Trigger out-of-band SMS verification code to customer's registered phone.",
+      "4. Advise IT administrator to allowlist identity.supportcorp.com."
+    ]
+  },
+  {
+    "ticket_id": "RES-8015",
+    "customer_issue": "Package delivered in torn packaging and the internal seal was broken. Missing power adapter.",
+    "category": "Logistics & Hardware",
+    "root_cause": "Carrier transit damage and package tampering during regional hub sorting.",
+    "verified_solution": "Filed carrier damage claim with carrier tracking ORD-94812. Immediately dispatched an expedited missing accessory package via priority courier.",
+    "resolution_steps": [
+      "1. Verify package photos uploaded by customer.",
+      "2. Initiate carrier claim #CLM-4019.",
+      "3. Create replacement order for PowerBrick 65W with free 1-day shipping.",
+      "4. Credited $20 courtesy credit to customer account for inconvenience."
+    ]
+  },
+  {
+    "ticket_id": "RES-8019",
+    "customer_issue": "The user interface is extremely confusing and slow. It takes 10 clicks just to export an invoice.",
+    "category": "Software & Feature",
+    "root_cause": "User was manually downloading statements row-by-row instead of using the Batch CSV Quick Export feature introduced in v2.8.",
+    "verified_solution": "Guided customer to Billing -> Overview -> Quick Export icon (top right corner). Provided short GIF screencast showing 1-click batch export.",
+    "resolution_steps": [
+      "1. Share direct link to batch export dashboard.",
+      "2. Provide step-by-step navigation shortcut (Press Alt+E).",
+      "3. Log feature request with UX team to make the batch button more prominent on mobile."
+    ]
+  },
+  {
+    "ticket_id": "RES-8024",
+    "customer_issue": "Audio latency is awful during gaming sessions on EchoPods Pro. Mic is also very quiet.",
+    "category": "Audio & Peripherals",
+    "root_cause": "Windows default audio profile was selecting Hands-Free AG Audio mode instead of Stereo + Low Latency aptX.",
+    "verified_solution": "Configured sound settings in Windows Control Panel -> Disable 'EchoPods Hands-Free Telephony' under services, enabling pure Stereo and microphone boosting to +10dB.",
+    "resolution_steps": [
+      "1. Open Control Panel -> Devices and Printers -> EchoPods Pro -> Properties.",
+      "2. Switch to Services tab -> Uncheck 'Handsfree Telephony'.",
+      "3. Set Sound Settings default device to 'EchoPods Pro Stereo'.",
+      "4. In game settings, set voice input device to standalone microphone or select Boost +10dB."
+    ]
+  },
+  {
+    "ticket_id": "RES-8025",
+    "customer_issue": "Could you clarify whether cloud backup is encrypted at rest?",
+    "category": "Technical & Security",
+    "root_cause": "Customer conducting periodic vendor security and compliance review regarding cloud backup storage.",
+    "verified_solution": "Confirmed AES-256 at rest with AWS KMS / FIPS 140-2 Level 3 HSM and TLS 1.3 in transit. Provided direct link to official Security Whitepaper and SOC 2 Type II audit certification.",
+    "resolution_steps": [
+      "1. Confirm CloudSync backup encryption standard (AES-256-GCM).",
+      "2. Confirm in-transit encryption (TLS 1.3 with Perfect Forward Secrecy).",
+      "3. Reference SOC 2 Type II and ISO 27001 certifications.",
+      "4. Provide security portal link https://cloudsync.internal/security."
+    ]
+  },
+  {
+    "ticket_id": "RES-8031",
+    "customer_issue": "My subscription was cancelled but I never requested cancellation. I am still being charged.",
+    "category": "Billing",
+    "root_cause": "Payment method on file expired causing dunning failure. Automated dunning cycle exhausted after 3 retries over 7 days, triggering account suspension. Customer was not aware expiry was approaching.",
+    "verified_solution": "Reactivated subscription after customer updated credit card. Waived the missed month charge as goodwill. Added proactive billing alert emails 30 days before card expiry.",
+    "resolution_steps": [
+      "1. Confirm subscription cancellation timestamp and dunning failure reason in Billing Console.",
+      "2. Customer updates payment method at portal.supportcorp.com/billing/payment-method.",
+      "3. Trigger manual charge retry via Billing Console.",
+      "4. Apply one-month waiver credit of $12 to account as goodwill for failed notification.",
+      "5. Enable 30-day card expiry warning email for customer account."
+    ]
+  },
+  {
+    "ticket_id": "RES-8037",
+    "customer_issue": "CloudSync is not syncing between my laptop and my phone. Files updated on phone do not appear on laptop.",
+    "category": "Technical",
+    "root_cause": "Stale OAuth token on laptop CloudSync client. Desktop client lost sync session after a forced OS update that restarted all services without re-authenticating.",
+    "verified_solution": "Guided customer to sign out and sign back in on desktop CloudSync client. OAuth session re-established and files synced within 90 seconds.",
+    "resolution_steps": [
+      "1. Open CloudSync on desktop -> Click account avatar (top right) -> Sign Out.",
+      "2. Close CloudSync fully (check system tray).",
+      "3. Reopen CloudSync -> Sign In with credentials.",
+      "4. Wait 60-90 seconds for initial sync reconciliation. Verify files appear from phone."
+    ]
+  },
+  {
+    "ticket_id": "RES-8042",
+    "customer_issue": "I accidentally deleted an entire project folder. Can the files be recovered?",
+    "category": "Technical",
+    "root_cause": "Customer permanently deleted a shared folder. Files were in Trash for 12 days (within 180-day retention for Professional plan).",
+    "verified_solution": "Recovered all 847 files from CloudSync Trash via admin Data Recovery Console. Restored to original path. Customer confirmed full recovery.",
+    "resolution_steps": [
+      "1. Admin Portal -> Data Recovery Console -> Enter account ID.",
+      "2. Locate deletion event in audit log (timestamp: 12 days prior).",
+      "3. Initiate folder restore to original path.",
+      "4. Notify customer via email with restore confirmation and new folder path.",
+      "5. Restoration completed in 8 minutes (847 files, 2.3 GB)."
+    ]
+  },
+  {
+    "ticket_id": "RES-8048",
+    "customer_issue": "I cannot connect CloudSync at the office. It works fine at home. Getting ERR_NET_TIMEOUT.",
+    "category": "Technical",
+    "root_cause": "Corporate firewall blocking outbound traffic to sync.cloudsync.internal on port 443. IT policy did not include the CloudSync endpoints in the allowlist.",
+    "verified_solution": "Provided IT Admin Network Config Guide. Customer's IT team added sync.cloudsync.internal and api.supportcorp.com to firewall allowlist. Connection restored immediately.",
+    "resolution_steps": [
+      "1. Confirm error is ERR_NET_TIMEOUT and reproducible only on corporate network.",
+      "2. Share IT Admin Network Configuration Guide: https://supportcorp.com/docs/network-config.",
+      "3. Required endpoints to allowlist: api.supportcorp.com:443, sync.cloudsync.internal:443, auth.identity.supportcorp.com:443.",
+      "4. Customer's IT team updated firewall rules within 2 hours.",
+      "5. Verified connectivity restored via app diagnostic test."
+    ]
+  },
+  {
+    "ticket_id": "RES-8053",
+    "customer_issue": "I want to downgrade from Team plan to Professional. Will I get a refund for the remaining days?",
+    "category": "Billing",
+    "root_cause": "Customer reducing team size, no longer needs multi-seat Team plan. Needs clarity on proration and refund policy.",
+    "verified_solution": "Explained that downgrade takes effect from next billing cycle with no prorated refund for current cycle (per policy). Customer confirmed downgrade via self-serve portal.",
+    "resolution_steps": [
+      "1. Explain proration policy: downgrade applies from next renewal date, no partial refund for current period.",
+      "2. Confirm storage usage is within Professional plan limit (100 GB) before downgrade.",
+      "3. Provide link to plan change page: portal.supportcorp.com/billing/change-plan.",
+      "4. Customer completed downgrade self-serve. Sent email confirmation of effective date."
+    ]
+  }
+]

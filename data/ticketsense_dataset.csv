@@ -1,0 +1,181 @@
+ticket_id,ticket_text,sentiment,urgency,order_id,product_name,category
+TCK-1001,My order has not arrived yet. It's been two weeks past the delivery estimate!,negative,high,ORD-93810,Smart Watch V2,Wearables
+TCK-1002,"The screen cracked on the first day itself. Terrible build quality, I want a refund.",negative,critical,ORD-24592,Aura Display 27,Monitors
+TCK-1003,Your customer service phone line disconnected three times in a row. Very frustrating experience.,negative,high,ORD-13278,Support Service,Customer Support
+TCK-1004,The battery drains in less than 2 hours. This is not what was advertised in the specs.,negative,medium,ORD-46048,EchoPods Pro,Audio
+TCK-1005,I was billed twice on my credit card for the same subscription. Please reverse the duplicate charge immediately.,negative,critical,ORD-42098,CloudSync Monthly,Software
+TCK-1006,The mobile application crashes every time I tap on account settings after the latest update.,negative,high,ORD-39256,Mobile App iOS,Software
+TCK-1007,Received the wrong color and wrong model altogether. Please initiate replacement right away.,negative,high,ORD-28289,UltraBook 15,Laptops
+TCK-1008,The user interface is extremely confusing and slow. It takes 10 clicks just to export an invoice.,negative,medium,ORD-23434,ERP Lite,Software
+TCK-1009,"Defective power adapter received, sparks flew when plugged in! Severe safety concern.",negative,critical,ORD-98696,PowerBrick 65W,Accessories
+TCK-1010,Package was delivered in torn packaging and the internal seal was broken.,negative,high,ORD-81482,Wireless Mouse,Peripherals
+TCK-1011,No response from your email support for 5 business days. Completely unacceptable delay.,negative,high,ORD-21395,Support Service,Customer Support
+TCK-1012,Audio latency is awful during gaming sessions. Mic is also very quiet.,negative,medium,ORD-87397,EchoPods Pro,Audio
+TCK-1013,The cooling fan is making a grinding noise right out of the box. Extremely disappointed.,negative,high,ORD-65302,UltraBook 15,Laptops
+TCK-1014,Cancellation request was ignored and money was deducted anyway. Fraudulent behavior.,negative,critical,ORD-14165,CloudSync Annual,Software
+TCK-1015,The strap broke during my morning jog. Cheap material used.,negative,medium,ORD-13905,Smart Watch V2,Wearables
+TCK-1016,"Cannot reset password, reset link email never arrives in inbox or spam.",negative,high,ORD-22280,Identity Portal,Software
+TCK-1017,Bluetooth keeps disconnecting every 5 minutes from my laptop.,negative,medium,ORD-38657,Wireless Mouse,Peripherals
+TCK-1018,Camera resolution is very blurry and pixelated under normal room lighting.,negative,medium,ORD-40495,Webcam HD Pro,Peripherals
+TCK-1019,Product manual came in a foreign language with no English translation available.,negative,low,ORD-76237,Smart Watch V2,Wearables
+TCK-1020,Delivery person refused to bring the heavy monitor up to the second floor.,negative,medium,ORD-88907,Aura Display 27,Monitors
+TCK-1021,Could you please provide the tracking number for order ORD-10041?,neutral,low,ORD-13478,Smart Watch V2,Wearables
+TCK-1022,How do I update the shipping address on an order placed 10 minutes ago?,neutral,medium,ORD-83563,UltraBook 15,Laptops
+TCK-1023,What are the system requirements to run the software on Windows 11?,neutral,low,ORD-36062,ERP Lite,Software
+TCK-1024,Is the Aura Display 27 compatible with VESA 100x100 wall mounts?,neutral,low,ORD-95181,Aura Display 27,Monitors
+TCK-1025,I would like to request an updated invoice with my company VAT/GST number.,neutral,medium,ORD-81426,PowerBrick 65W,Accessories
+TCK-1026,Where can I download the latest firmware update for the EchoPods Pro?,neutral,low,ORD-64987,EchoPods Pro,Audio
+TCK-1027,Can I change my payment method from monthly credit card to annual PayPal?,neutral,low,ORD-38893,CloudSync Monthly,Software
+TCK-1028,What is the warranty period for replacement parts under the standard plan?,neutral,low,ORD-68878,UltraBook 15,Laptops
+TCK-1029,Do you offer student discounts or educational pricing for software licenses?,neutral,low,ORD-87236,ERP Lite,Software
+TCK-1030,Please confirm if the package requires a physical signature upon delivery.,neutral,low,ORD-46463,Aura Display 27,Monitors
+TCK-1031,How many devices can be synced simultaneously under one account?,neutral,low,ORD-10851,CloudSync Monthly,Software
+TCK-1032,I need to know the return policy window for unopened accessories.,neutral,low,ORD-30926,PowerBrick 65W,Accessories
+TCK-1033,Is there an option to extend the warranty for another 2 years?,neutral,low,ORD-65392,Smart Watch V2,Wearables
+TCK-1034,Can I use this webcam with third-party streaming software like OBS?,neutral,low,ORD-54597,Webcam HD Pro,Peripherals
+TCK-1035,Please send the user manual PDF to my registered email address.,neutral,low,ORD-46421,EchoPods Pro,Audio
+TCK-1036,What are the available color options for the replacement bands?,neutral,low,ORD-30379,Smart Watch V2,Wearables
+TCK-1037,Does the mouse support programmable macro buttons on macOS?,neutral,low,ORD-38221,Wireless Mouse,Peripherals
+TCK-1038,Inquiring about corporate bulk order discounts for 50 units.,neutral,low,ORD-54118,UltraBook 15,Laptops
+TCK-1039,Where are your authorized repair service centers located in Chicago?,neutral,medium,ORD-23396,Aura Display 27,Monitors
+TCK-1040,Could you clarify whether cloud backup is encrypted at rest?,neutral,low,ORD-22156,CloudSync Annual,Software
+TCK-1041,Thank you so much! The replacement laptop arrived today and works flawlessly.,positive,low,ORD-59797,UltraBook 15,Laptops
+TCK-1042,Sarah from customer support was incredibly helpful and solved my issue in minutes. Kudos!,positive,low,ORD-22676,Support Service,Customer Support
+TCK-1043,The sound quality on EchoPods Pro is astonishing for the price. Best headphones I have owned.,positive,low,ORD-57052,EchoPods Pro,Audio
+TCK-1044,Display colors are vibrant and zero dead pixels. Fantastic gaming and editing monitor!,positive,low,ORD-55082,Aura Display 27,Monitors
+TCK-1045,Fastest delivery ever! Ordered yesterday afternoon and arrived this morning.,positive,low,ORD-89131,PowerBrick 65W,Accessories
+TCK-1046,The new UI update in version 3.0 made workflows 10x faster. Outstanding job product team!,positive,low,ORD-44671,ERP Lite,Software
+TCK-1047,Battery life exceeds expectations - lasting 4 full days on a single charge.,positive,low,ORD-15695,Smart Watch V2,Wearables
+TCK-1048,Effortless refund processing. Really appreciate the hassle-free customer policy.,positive,low,ORD-70217,Support Service,Customer Support
+TCK-1049,The ergonomics of this mouse completely relieved my wrist pain during work.,positive,low,ORD-80284,Wireless Mouse,Peripherals
+TCK-1050,Crystal clear video quality on Zoom calls. My colleagues immediately noticed the upgrade.,positive,low,ORD-26361,Webcam HD Pro,Peripherals
+TCK-1051,Impressed with the automated backup feature. It saved our team from losing critical files yesterday.,positive,low,ORD-59615,CloudSync Annual,Software
+TCK-1052,Great packaging and premium build materials. Feels like a high-end luxury gadget.,positive,low,ORD-20328,Smart Watch V2,Wearables
+TCK-1053,Your tech support agent walked me through the driver installation with immense patience.,positive,low,ORD-82357,Support Service,Customer Support
+TCK-1054,"Lightweight, super-fast boot time, and quiet fans. Highly recommend this laptop.",positive,low,ORD-48427,UltraBook 15,Laptops
+TCK-1055,Seamless data migration from my old device. Everything worked on the first try.,positive,low,ORD-92397,Smart Watch V2,Wearables
+TCK-1056,Excellent value for money. Built solid and cables are heavy-duty braided.,positive,low,ORD-91070,PowerBrick 65W,Accessories
+TCK-1057,Outstanding noise cancellation during flights. Completely blocked out cabin noise.,positive,low,ORD-57400,EchoPods Pro,Audio
+TCK-1058,I love the minimalist design and smooth scrolling. Five stars!,positive,low,ORD-85674,Wireless Mouse,Peripherals
+TCK-1059,Quick response from live chat agent Alex who solved my billing inquiry immediately.,positive,low,ORD-35203,Support Service,Customer Support
+TCK-1060,Crisp text rendering and HDR looks magnificent. Best purchase this year.,positive,low,ORD-19116,Aura Display 27,Monitors
+TCK-1061,"Hello support, my order has not arrived yet. it's been two weeks past the delivery estimate!",negative,high,ORD-16006,Smart Watch V2,Wearables
+TCK-1062,"Hello support, the screen cracked on the first day itself. terrible build quality, i want a refund.",negative,critical,ORD-96673,Aura Display 27,Monitors
+TCK-1063,"Hello support, your customer service phone line disconnected three times in a row. very frustrating experience.",negative,high,ORD-39871,Support Service,Customer Support
+TCK-1064,"Hello support, the battery drains in less than 2 hours. this is not what was advertised in the specs.",negative,medium,ORD-47930,EchoPods Pro,Audio
+TCK-1065,"Hello support, i was billed twice on my credit card for the same subscription. please reverse the duplicate charge immediately.",negative,critical,ORD-20458,CloudSync Monthly,Software
+TCK-1066,"Hello support, the mobile application crashes every time i tap on account settings after the latest update.",negative,high,ORD-40512,Mobile App iOS,Software
+TCK-1067,"Hello support, received the wrong color and wrong model altogether. please initiate replacement right away.",negative,high,ORD-23238,UltraBook 15,Laptops
+TCK-1068,"Hello support, the user interface is extremely confusing and slow. it takes 10 clicks just to export an invoice.",negative,medium,ORD-59823,ERP Lite,Software
+TCK-1069,"Hello support, defective power adapter received, sparks flew when plugged in! severe safety concern.",negative,critical,ORD-46434,PowerBrick 65W,Accessories
+TCK-1070,"Hello support, package was delivered in torn packaging and the internal seal was broken.",negative,high,ORD-69429,Wireless Mouse,Peripherals
+TCK-1071,"Hello support, no response from your email support for 5 business days. completely unacceptable delay.",negative,high,ORD-93320,Support Service,Customer Support
+TCK-1072,"Hello support, audio latency is awful during gaming sessions. mic is also very quiet.",negative,medium,ORD-57819,EchoPods Pro,Audio
+TCK-1073,"Hello support, the cooling fan is making a grinding noise right out of the box. extremely disappointed.",negative,high,ORD-31319,UltraBook 15,Laptops
+TCK-1074,"Hello support, cancellation request was ignored and money was deducted anyway. fraudulent behavior.",negative,critical,ORD-58520,CloudSync Annual,Software
+TCK-1075,"Hello support, the strap broke during my morning jog. cheap material used.",negative,medium,ORD-56566,Smart Watch V2,Wearables
+TCK-1076,"Hello support, cannot reset password, reset link email never arrives in inbox or spam.",negative,high,ORD-37460,Identity Portal,Software
+TCK-1077,"Hello support, bluetooth keeps disconnecting every 5 minutes from my laptop.",negative,medium,ORD-97841,Wireless Mouse,Peripherals
+TCK-1078,"Hello support, camera resolution is very blurry and pixelated under normal room lighting.",negative,medium,ORD-44993,Webcam HD Pro,Peripherals
+TCK-1079,"Hello support, product manual came in a foreign language with no english translation available.",negative,low,ORD-99593,Smart Watch V2,Wearables
+TCK-1080,"Hello support, delivery person refused to bring the heavy monitor up to the second floor.",negative,medium,ORD-94939,Aura Display 27,Monitors
+TCK-1081,"Hello support, could you please provide the tracking number for order ord-10041?",neutral,low,ORD-19358,Smart Watch V2,Wearables
+TCK-1082,"Hello support, how do i update the shipping address on an order placed 10 minutes ago?",neutral,medium,ORD-89840,UltraBook 15,Laptops
+TCK-1083,"Hello support, what are the system requirements to run the software on windows 11?",neutral,low,ORD-93227,ERP Lite,Software
+TCK-1084,"Hello support, is the aura display 27 compatible with vesa 100x100 wall mounts?",neutral,low,ORD-32431,Aura Display 27,Monitors
+TCK-1085,"Hello support, i would like to request an updated invoice with my company vat/gst number.",neutral,medium,ORD-80010,PowerBrick 65W,Accessories
+TCK-1086,"Hello support, where can i download the latest firmware update for the echopods pro?",neutral,low,ORD-42087,EchoPods Pro,Audio
+TCK-1087,"Hello support, can i change my payment method from monthly credit card to annual paypal?",neutral,low,ORD-31417,CloudSync Monthly,Software
+TCK-1088,"Hello support, what is the warranty period for replacement parts under the standard plan?",neutral,low,ORD-70589,UltraBook 15,Laptops
+TCK-1089,"Hello support, do you offer student discounts or educational pricing for software licenses?",neutral,low,ORD-59735,ERP Lite,Software
+TCK-1090,"Hello support, please confirm if the package requires a physical signature upon delivery.",neutral,low,ORD-45382,Aura Display 27,Monitors
+TCK-1091,"Hello support, how many devices can be synced simultaneously under one account?",neutral,low,ORD-93886,CloudSync Monthly,Software
+TCK-1092,"Hello support, i need to know the return policy window for unopened accessories.",neutral,low,ORD-83000,PowerBrick 65W,Accessories
+TCK-1093,"Hello support, is there an option to extend the warranty for another 2 years?",neutral,low,ORD-38785,Smart Watch V2,Wearables
+TCK-1094,"Hello support, can i use this webcam with third-party streaming software like obs?",neutral,low,ORD-99733,Webcam HD Pro,Peripherals
+TCK-1095,"Hello support, please send the user manual pdf to my registered email address.",neutral,low,ORD-52504,EchoPods Pro,Audio
+TCK-1096,"Hello support, what are the available color options for the replacement bands?",neutral,low,ORD-17331,Smart Watch V2,Wearables
+TCK-1097,"Hello support, does the mouse support programmable macro buttons on macos?",neutral,low,ORD-40021,Wireless Mouse,Peripherals
+TCK-1098,"Hello support, inquiring about corporate bulk order discounts for 50 units.",neutral,low,ORD-14207,UltraBook 15,Laptops
+TCK-1099,"Hello support, where are your authorized repair service centers located in chicago?",neutral,medium,ORD-51347,Aura Display 27,Monitors
+TCK-1100,"Hello support, could you clarify whether cloud backup is encrypted at rest?",neutral,low,ORD-62581,CloudSync Annual,Software
+TCK-1101,"Hello support, thank you so much! the replacement laptop arrived today and works flawlessly.",positive,low,ORD-45093,UltraBook 15,Laptops
+TCK-1102,"Hello support, sarah from customer support was incredibly helpful and solved my issue in minutes. kudos!",positive,low,ORD-18675,Support Service,Customer Support
+TCK-1103,"Hello support, the sound quality on echopods pro is astonishing for the price. best headphones i have owned.",positive,low,ORD-37653,EchoPods Pro,Audio
+TCK-1104,"Hello support, display colors are vibrant and zero dead pixels. fantastic gaming and editing monitor!",positive,low,ORD-84341,Aura Display 27,Monitors
+TCK-1105,"Hello support, fastest delivery ever! ordered yesterday afternoon and arrived this morning.",positive,low,ORD-51245,PowerBrick 65W,Accessories
+TCK-1106,"Hello support, the new ui update in version 3.0 made workflows 10x faster. outstanding job product team!",positive,low,ORD-37869,ERP Lite,Software
+TCK-1107,"Hello support, battery life exceeds expectations - lasting 4 full days on a single charge.",positive,low,ORD-95909,Smart Watch V2,Wearables
+TCK-1108,"Hello support, effortless refund processing. really appreciate the hassle-free customer policy.",positive,low,ORD-75435,Support Service,Customer Support
+TCK-1109,"Hello support, the ergonomics of this mouse completely relieved my wrist pain during work.",positive,low,ORD-61856,Wireless Mouse,Peripherals
+TCK-1110,"Hello support, crystal clear video quality on zoom calls. my colleagues immediately noticed the upgrade.",positive,low,ORD-94259,Webcam HD Pro,Peripherals
+TCK-1111,"Hello support, impressed with the automated backup feature. it saved our team from losing critical files yesterday.",positive,low,ORD-70142,CloudSync Annual,Software
+TCK-1112,"Hello support, great packaging and premium build materials. feels like a high-end luxury gadget.",positive,low,ORD-28726,Smart Watch V2,Wearables
+TCK-1113,"Hello support, your tech support agent walked me through the driver installation with immense patience.",positive,low,ORD-44718,Support Service,Customer Support
+TCK-1114,"Hello support, lightweight, super-fast boot time, and quiet fans. highly recommend this laptop.",positive,low,ORD-28301,UltraBook 15,Laptops
+TCK-1115,"Hello support, seamless data migration from my old device. everything worked on the first try.",positive,low,ORD-42325,Smart Watch V2,Wearables
+TCK-1116,"Hello support, excellent value for money. built solid and cables are heavy-duty braided.",positive,low,ORD-83579,PowerBrick 65W,Accessories
+TCK-1117,"Hello support, outstanding noise cancellation during flights. completely blocked out cabin noise.",positive,low,ORD-80644,EchoPods Pro,Audio
+TCK-1118,"Hello support, i love the minimalist design and smooth scrolling. five stars!",positive,low,ORD-44438,Wireless Mouse,Peripherals
+TCK-1119,"Hello support, quick response from live chat agent alex who solved my billing inquiry immediately.",positive,low,ORD-86622,Support Service,Customer Support
+TCK-1120,"Hello support, crisp text rendering and hdr looks magnificent. best purchase this year.",positive,low,ORD-66155,Aura Display 27,Monitors
+TCK-1121,Regarding my recent order: My order has not arrived yet. It's been two weeks past the delivery estimate!,negative,high,ORD-86484,Smart Watch V2,Wearables
+TCK-1122,"Regarding my recent order: The screen cracked on the first day itself. Terrible build quality, I want a refund.",negative,critical,ORD-62350,Aura Display 27,Monitors
+TCK-1123,Regarding my recent order: Your customer service phone line disconnected three times in a row. Very frustrating experience.,negative,high,ORD-57447,Support Service,Customer Support
+TCK-1124,Regarding my recent order: The battery drains in less than 2 hours. This is not what was advertised in the specs.,negative,medium,ORD-38746,EchoPods Pro,Audio
+TCK-1125,Regarding my recent order: I was billed twice on my credit card for the same subscription. Please reverse the duplicate charge immediately.,negative,critical,ORD-28131,CloudSync Monthly,Software
+TCK-1126,Regarding my recent order: The mobile application crashes every time I tap on account settings after the latest update.,negative,high,ORD-76784,Mobile App iOS,Software
+TCK-1127,Regarding my recent order: Received the wrong color and wrong model altogether. Please initiate replacement right away.,negative,high,ORD-74686,UltraBook 15,Laptops
+TCK-1128,Regarding my recent order: The user interface is extremely confusing and slow. It takes 10 clicks just to export an invoice.,negative,medium,ORD-21915,ERP Lite,Software
+TCK-1129,"Regarding my recent order: Defective power adapter received, sparks flew when plugged in! Severe safety concern.",negative,critical,ORD-16175,PowerBrick 65W,Accessories
+TCK-1130,Regarding my recent order: Package was delivered in torn packaging and the internal seal was broken.,negative,high,ORD-24371,Wireless Mouse,Peripherals
+TCK-1131,Regarding my recent order: No response from your email support for 5 business days. Completely unacceptable delay.,negative,high,ORD-30033,Support Service,Customer Support
+TCK-1132,Regarding my recent order: Audio latency is awful during gaming sessions. Mic is also very quiet.,negative,medium,ORD-92240,EchoPods Pro,Audio
+TCK-1133,Regarding my recent order: The cooling fan is making a grinding noise right out of the box. Extremely disappointed.,negative,high,ORD-30969,UltraBook 15,Laptops
+TCK-1134,Regarding my recent order: Cancellation request was ignored and money was deducted anyway. Fraudulent behavior.,negative,critical,ORD-99192,CloudSync Annual,Software
+TCK-1135,Regarding my recent order: The strap broke during my morning jog. Cheap material used.,negative,medium,ORD-65333,Smart Watch V2,Wearables
+TCK-1136,"Regarding my recent order: Cannot reset password, reset link email never arrives in inbox or spam.",negative,high,ORD-88172,Identity Portal,Software
+TCK-1137,Regarding my recent order: Bluetooth keeps disconnecting every 5 minutes from my laptop.,negative,medium,ORD-18326,Wireless Mouse,Peripherals
+TCK-1138,Regarding my recent order: Camera resolution is very blurry and pixelated under normal room lighting.,negative,medium,ORD-60432,Webcam HD Pro,Peripherals
+TCK-1139,Regarding my recent order: Product manual came in a foreign language with no English translation available.,negative,low,ORD-60019,Smart Watch V2,Wearables
+TCK-1140,Regarding my recent order: Delivery person refused to bring the heavy monitor up to the second floor.,negative,medium,ORD-88104,Aura Display 27,Monitors
+TCK-1141,Regarding my recent order: Could you please provide the tracking number for order ORD-10041?,neutral,low,ORD-71348,Smart Watch V2,Wearables
+TCK-1142,Regarding my recent order: How do I update the shipping address on an order placed 10 minutes ago?,neutral,medium,ORD-79352,UltraBook 15,Laptops
+TCK-1143,Regarding my recent order: What are the system requirements to run the software on Windows 11?,neutral,low,ORD-42953,ERP Lite,Software
+TCK-1144,Regarding my recent order: Is the Aura Display 27 compatible with VESA 100x100 wall mounts?,neutral,low,ORD-82512,Aura Display 27,Monitors
+TCK-1145,Regarding my recent order: I would like to request an updated invoice with my company VAT/GST number.,neutral,medium,ORD-11504,PowerBrick 65W,Accessories
+TCK-1146,Regarding my recent order: Where can I download the latest firmware update for the EchoPods Pro?,neutral,low,ORD-99166,EchoPods Pro,Audio
+TCK-1147,Regarding my recent order: Can I change my payment method from monthly credit card to annual PayPal?,neutral,low,ORD-25014,CloudSync Monthly,Software
+TCK-1148,Regarding my recent order: What is the warranty period for replacement parts under the standard plan?,neutral,low,ORD-99353,UltraBook 15,Laptops
+TCK-1149,Regarding my recent order: Do you offer student discounts or educational pricing for software licenses?,neutral,low,ORD-80381,ERP Lite,Software
+TCK-1150,Regarding my recent order: Please confirm if the package requires a physical signature upon delivery.,neutral,low,ORD-44973,Aura Display 27,Monitors
+TCK-1151,Regarding my recent order: How many devices can be synced simultaneously under one account?,neutral,low,ORD-94012,CloudSync Monthly,Software
+TCK-1152,Regarding my recent order: I need to know the return policy window for unopened accessories.,neutral,low,ORD-54587,PowerBrick 65W,Accessories
+TCK-1153,Regarding my recent order: Is there an option to extend the warranty for another 2 years?,neutral,low,ORD-24621,Smart Watch V2,Wearables
+TCK-1154,Regarding my recent order: Can I use this webcam with third-party streaming software like OBS?,neutral,low,ORD-48469,Webcam HD Pro,Peripherals
+TCK-1155,Regarding my recent order: Please send the user manual PDF to my registered email address.,neutral,low,ORD-66985,EchoPods Pro,Audio
+TCK-1156,Regarding my recent order: What are the available color options for the replacement bands?,neutral,low,ORD-30730,Smart Watch V2,Wearables
+TCK-1157,Regarding my recent order: Does the mouse support programmable macro buttons on macOS?,neutral,low,ORD-69470,Wireless Mouse,Peripherals
+TCK-1158,Regarding my recent order: Inquiring about corporate bulk order discounts for 50 units.,neutral,low,ORD-10425,UltraBook 15,Laptops
+TCK-1159,Regarding my recent order: Where are your authorized repair service centers located in Chicago?,neutral,medium,ORD-44522,Aura Display 27,Monitors
+TCK-1160,Regarding my recent order: Could you clarify whether cloud backup is encrypted at rest?,neutral,low,ORD-75612,CloudSync Annual,Software
+TCK-1161,Regarding my recent order: Thank you so much! The replacement laptop arrived today and works flawlessly.,positive,low,ORD-33416,UltraBook 15,Laptops
+TCK-1162,Regarding my recent order: Sarah from customer support was incredibly helpful and solved my issue in minutes. Kudos!,positive,low,ORD-76542,Support Service,Customer Support
+TCK-1163,Regarding my recent order: The sound quality on EchoPods Pro is astonishing for the price. Best headphones I have owned.,positive,low,ORD-23947,EchoPods Pro,Audio
+TCK-1164,Regarding my recent order: Display colors are vibrant and zero dead pixels. Fantastic gaming and editing monitor!,positive,low,ORD-91959,Aura Display 27,Monitors
+TCK-1165,Regarding my recent order: Fastest delivery ever! Ordered yesterday afternoon and arrived this morning.,positive,low,ORD-49117,PowerBrick 65W,Accessories
+TCK-1166,Regarding my recent order: The new UI update in version 3.0 made workflows 10x faster. Outstanding job product team!,positive,low,ORD-93748,ERP Lite,Software
+TCK-1167,Regarding my recent order: Battery life exceeds expectations - lasting 4 full days on a single charge.,positive,low,ORD-76540,Smart Watch V2,Wearables
+TCK-1168,Regarding my recent order: Effortless refund processing. Really appreciate the hassle-free customer policy.,positive,low,ORD-89818,Support Service,Customer Support
+TCK-1169,Regarding my recent order: The ergonomics of this mouse completely relieved my wrist pain during work.,positive,low,ORD-36071,Wireless Mouse,Peripherals
+TCK-1170,Regarding my recent order: Crystal clear video quality on Zoom calls. My colleagues immediately noticed the upgrade.,positive,low,ORD-30032,Webcam HD Pro,Peripherals
+TCK-1171,Regarding my recent order: Impressed with the automated backup feature. It saved our team from losing critical files yesterday.,positive,low,ORD-59009,CloudSync Annual,Software
+TCK-1172,Regarding my recent order: Great packaging and premium build materials. Feels like a high-end luxury gadget.,positive,low,ORD-31174,Smart Watch V2,Wearables
+TCK-1173,Regarding my recent order: Your tech support agent walked me through the driver installation with immense patience.,positive,low,ORD-80697,Support Service,Customer Support
+TCK-1174,"Regarding my recent order: Lightweight, super-fast boot time, and quiet fans. Highly recommend this laptop.",positive,low,ORD-79514,UltraBook 15,Laptops
+TCK-1175,Regarding my recent order: Seamless data migration from my old device. Everything worked on the first try.,positive,low,ORD-10074,Smart Watch V2,Wearables
+TCK-1176,Regarding my recent order: Excellent value for money. Built solid and cables are heavy-duty braided.,positive,low,ORD-88504,PowerBrick 65W,Accessories
+TCK-1177,Regarding my recent order: Outstanding noise cancellation during flights. Completely blocked out cabin noise.,positive,low,ORD-52487,EchoPods Pro,Audio
+TCK-1178,Regarding my recent order: I love the minimalist design and smooth scrolling. Five stars!,positive,low,ORD-74042,Wireless Mouse,Peripherals
+TCK-1179,Regarding my recent order: Quick response from live chat agent Alex who solved my billing inquiry immediately.,positive,low,ORD-12552,Support Service,Customer Support
+TCK-1180,Regarding my recent order: Crisp text rendering and HDR looks magnificent. Best purchase this year.,positive,low,ORD-24662,Aura Display 27,Monitors
