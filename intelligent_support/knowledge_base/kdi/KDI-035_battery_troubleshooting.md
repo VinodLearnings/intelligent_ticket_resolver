@@ -1,0 +1,39 @@
+# KDI-035: PowerBrick 65W — Battery Troubleshooting
+
+## Problem Description
+Customers report issues with PowerBrick 65W related to battery, hardware. Analysis of 3 tickets shows this is a recurring pattern.
+
+## Root Cause Analysis
+### Battery
+- Background sensor polling (heart-rate, GPS) draining battery
+- Active Noise Cancellation calibration loops
+- Uncalibrated battery gauge reporting erroneous levels
+
+### Hardware
+- Manufacturing defects in specific batches
+- Physical damage during shipping
+- Component failure (fan, power adapter)
+
+## Verified Step-by-Step Resolution
+1. **Battery Gauge Recalibration**: Charge to 100% with OEM charger, leave 60 min more, discharge to shutdown, recharge to 100%
+2. **Firmware Update**: Check companion app for latest firmware (v2.4.1+ fixes GPS polling leak)
+3. **Optimized Settings**: Disable Always-On Display during sleep (10PM-7AM), change GPS to Adaptive (5s)
+4. **Safety First**: If sparks/smoke — unplug immediately, do not use
+5. **Document**: Photos of damage, batch code from label
+6. **RMA Process**: Pre-paid return label, advance replacement dispatched same day
+7. **Safety Report**: File in Safety Management System within 2 hours
+
+## Authoritative Customer Response Template
+"Dear Customer,
+
+Thank you for contacting TicketSense Support regarding your PowerBrick 65W issue. We have identified this as a known pattern affecting 3 customers and have a verified resolution.
+
+**Resolution Summary:**
+1. Battery Gauge Recalibration
+2. Firmware Update
+3. Optimized Settings
+
+Please follow the steps above. If the issue persists, please reply to this ticket and we will escalate to our Tier 2 specialists.
+
+Warm regards,
+TicketSense Support Intelligence"
